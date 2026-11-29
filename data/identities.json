@@ -1,32 +1,7292 @@
 [
   {
-    "id": "sample-idt-1",
-    "name": "(샘플) 기본 인격 A",
-    "sinner": "outis",
-    "skills": [
-      { "name": "1스킬", "sin": "gloom", "attack": "pierce", "base": 4, "coins": 2, "power": 2 },
-      { "name": "2스킬", "sin": "envy", "attack": "slash", "base": 3, "coins": 3, "power": 2 },
-      { "name": "3스킬", "sin": "pride", "attack": "pierce", "base": 5, "coins": 3, "power": 3 }
-    ]
-  },
-  {
-    "id": "sample-idt-2",
-    "name": "(샘플) 기본 인격 B",
+    "id": "idt-b5a436bc",
     "sinner": "yisang",
+    "name": "LCB 수감자",
+    "rarity": "1성",
+    "released": "2023.02.27",
     "skills": [
-      { "name": "1스킬", "sin": "sloth", "attack": "slash", "base": 4, "coins": 1, "power": 7 },
-      { "name": "2스킬", "sin": "gloom", "attack": "blunt", "base": 4, "coins": 2, "power": 4 },
-      { "name": "3스킬", "sin": "wrath", "attack": "slash", "base": 6, "coins": 3, "power": 3 }
+      {
+        "name": "1스킬 쳐내기",
+        "sin": "gloom",
+        "attack": "slash",
+        "base": 4,
+        "coins": 1,
+        "power": 7
+      },
+      {
+        "name": "2스킬 밀어찌르기",
+        "sin": "envy",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "3스킬 연격",
+        "sin": "sloth",
+        "attack": "slash",
+        "base": 6,
+        "coins": 3,
+        "power": 2
+      }
     ]
   },
   {
-    "id": "sample-idt-3",
-    "name": "(샘플) 기본 인격 C",
-    "sinner": "gregor",
+    "id": "idt-35b94203",
+    "sinner": "yisang",
+    "name": "남부 세븐 협회 6과",
+    "rarity": "2성",
+    "released": "2023.02.27",
     "skills": [
-      { "name": "1스킬", "sin": "lust", "attack": "blunt", "base": 3, "coins": 2, "power": 3 },
-      { "name": "2스킬", "sin": "gluttony", "attack": "pierce", "base": 4, "coins": 2, "power": 3 },
-      { "name": "3스킬", "sin": "wrath", "attack": "blunt", "base": 4, "coins": 4, "power": 2 }
+      {
+        "name": "1스킬 플레쉬",
+        "sin": "gloom",
+        "attack": "pierce",
+        "base": 5,
+        "coins": 1,
+        "power": 7
+      },
+      {
+        "name": "2스킬 리포스트",
+        "sin": "gluttony",
+        "attack": "pierce",
+        "base": 5,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "3스킬 물리네",
+        "sin": "sloth",
+        "attack": "blunt",
+        "base": 5,
+        "coins": 3,
+        "power": 3
+      }
+    ]
+  },
+  {
+    "id": "idt-d7719589",
+    "sinner": "yisang",
+    "name": "검계 살수",
+    "rarity": "3성",
+    "released": "2023.02.27",
+    "skills": [
+      {
+        "name": "1스킬 격세",
+        "sin": "pride",
+        "attack": "slash",
+        "base": 6,
+        "coins": 1,
+        "power": 7
+      },
+      {
+        "name": "2스킬 두의틀기",
+        "sin": "wrath",
+        "attack": "slash",
+        "base": 7,
+        "coins": 2,
+        "power": 2
+      },
+      {
+        "name": "3스킬 이면찬자",
+        "sin": "envy",
+        "attack": "slash",
+        "base": 8,
+        "coins": 3,
+        "power": 2
+      }
+    ]
+  },
+  {
+    "id": "idt-4c58356a",
+    "sinner": "yisang",
+    "name": "개화 E.G.O::동백",
+    "rarity": "3성",
+    "released": "2023.06.15",
+    "skills": [
+      {
+        "name": "1스킬 움트는 봉우리",
+        "sin": "gluttony",
+        "attack": "pierce",
+        "base": 3,
+        "coins": 3,
+        "power": 2
+      },
+      {
+        "name": "2스킬 찰나의 꽃바람",
+        "sin": "sloth",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 3,
+        "power": 4
+      },
+      {
+        "name": "3스킬 피를 머금은 향기",
+        "sin": "pride",
+        "attack": "pierce",
+        "base": 6,
+        "coins": 3,
+        "power": 4
+      }
+    ]
+  },
+  {
+    "id": "idt-1c4ef2ea",
+    "sinner": "yisang",
+    "name": "어금니 사무소 해결사",
+    "rarity": "2성",
+    "released": "2023.09.20",
+    "skills": [
+      {
+        "name": "1스킬 침착하게",
+        "sin": "lust",
+        "attack": "pierce",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 도박수",
+        "sin": "sloth",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 1,
+        "power": 12
+      },
+      {
+        "name": "3스킬 어금니 갈기",
+        "sin": "wrath",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 3,
+        "power": 3
+      }
+    ]
+  },
+  {
+    "id": "idt-782d2bea",
+    "sinner": "yisang",
+    "name": "W사 3등급 정리 요원",
+    "rarity": "3성",
+    "released": "2023.11.09",
+    "skills": [
+      {
+        "name": "1스킬 차원 긋기",
+        "sin": "sloth",
+        "attack": "slash",
+        "base": 5,
+        "coins": 1,
+        "power": 6
+      },
+      {
+        "name": "2스킬 에너지 순환",
+        "sin": "gluttony",
+        "attack": "pierce",
+        "base": 5,
+        "coins": 2,
+        "power": 5
+      },
+      {
+        "name": "3스킬 차원의 틈",
+        "sin": "gloom",
+        "attack": "pierce",
+        "base": 5,
+        "coins": 3,
+        "power": 4
+      }
+    ]
+  },
+  {
+    "id": "idt-7e801f99",
+    "sinner": "yisang",
+    "name": "피쿼드호 일등 항해사",
+    "rarity": "2성",
+    "released": "2023.12.07",
+    "skills": [
+      {
+        "name": "1스킬 후벼파기",
+        "sin": "pride",
+        "attack": "pierce",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 쑤시고 쑤시기",
+        "sin": "envy",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "3스킬 급습",
+        "sin": "gluttony",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 2,
+        "power": 6
+      }
+    ]
+  },
+  {
+    "id": "idt-2bc272a3",
+    "sinner": "yisang",
+    "name": "남부 디에치 협회 4과",
+    "rarity": "2성",
+    "released": "2024.01.25",
+    "skills": [
+      {
+        "name": "1스킬 지식 소모",
+        "sin": "gluttony",
+        "attack": "pierce",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 잠궈닫기",
+        "sin": "lust",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 3,
+        "power": 3
+      },
+      {
+        "name": "3스킬 지식의 가호",
+        "sin": "sloth",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 4,
+        "power": 2
+      }
+    ]
+  },
+  {
+    "id": "idt-e0507482",
+    "sinner": "yisang",
+    "name": "약지 점묘파 스튜던트",
+    "rarity": "3성",
+    "released": "2024.05.16",
+    "skills": [
+      {
+        "name": "1스킬 덧칠",
+        "sin": "gloom",
+        "attack": "pierce",
+        "base": 2,
+        "coins": 3,
+        "power": 3
+      },
+      {
+        "name": "2스킬 혈점묘화",
+        "sin": "lust",
+        "attack": "pierce",
+        "base": 8,
+        "coins": 1,
+        "power": 8
+      },
+      {
+        "name": "3스킬 핏방울 채색",
+        "sin": "sloth",
+        "attack": "pierce",
+        "base": 3,
+        "coins": 4,
+        "power": 3
+      }
+    ]
+  },
+  {
+    "id": "idt-2e675f77",
+    "sinner": "yisang",
+    "name": "로보토미 E.G.O::엄숙한 애도",
+    "rarity": "3성",
+    "released": "2024.09.05",
+    "skills": [
+      {
+        "name": "1스킬 떠난이에게 축하를",
+        "sin": "pride",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 남은자에게 엄숙한 애도를",
+        "sin": "gloom",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 2,
+        "power": 6
+      },
+      {
+        "name": "3스킬 이상으로 장례는 이상이오",
+        "sin": "sloth",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 4,
+        "power": 3
+      }
+    ]
+  },
+  {
+    "id": "idt-449c68a2",
+    "sinner": "yisang",
+    "name": "LCE E.G.O::초롱",
+    "rarity": "2성",
+    "released": "2025.01.23",
+    "skills": [
+      {
+        "name": "1스킬 E.G.O는 제식 장비라 할지라도,",
+        "sin": "sloth",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 2,
+        "power": 3
+      },
+      {
+        "name": "2스킬 로보토미때의 E.G.O보다 환상체와의 감응 정도에 따라",
+        "sin": "envy",
+        "attack": "pierce",
+        "base": 8,
+        "coins": 1,
+        "power": 6
+      },
+      {
+        "name": "3스킬 본체의 특징을 더 유연하게 활용 가능하오",
+        "sin": "gluttony",
+        "attack": "blunt",
+        "base": 16,
+        "coins": 3,
+        "power": -5
+      }
+    ]
+  },
+  {
+    "id": "idt-4233ea10",
+    "sinner": "yisang",
+    "name": "남부 리우 협회 3과",
+    "rarity": "3성",
+    "released": "2025.02.20",
+    "skills": [
+      {
+        "name": "1스킬 염참",
+        "sin": "sloth",
+        "attack": "slash",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 정면돌파",
+        "sin": "wrath",
+        "attack": "slash",
+        "base": 4,
+        "coins": 3,
+        "power": 4
+      },
+      {
+        "name": "3스킬 검의 흐름",
+        "sin": "envy",
+        "attack": "slash",
+        "base": 4,
+        "coins": 4,
+        "power": 3
+      }
+    ]
+  },
+  {
+    "id": "idt-b616eb10",
+    "sinner": "yisang",
+    "name": "N사 E.G.O::흉탄",
+    "rarity": "3성",
+    "released": "2025.07.03",
+    "skills": [
+      {
+        "name": "1스킬 헛점 파악",
+        "sin": "wrath",
+        "attack": "blunt",
+        "base": 5,
+        "coins": 1,
+        "power": 6
+      },
+      {
+        "name": "2스킬 꿰뚫으리라",
+        "sin": "lust",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 2,
+        "power": 6
+      },
+      {
+        "name": "3스킬 대상 조정 사격",
+        "sin": "pride",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 2,
+        "power": 7
+      }
+    ]
+  },
+  {
+    "id": "idt-4591620c",
+    "sinner": "yisang",
+    "name": "흑수 - 오 필두",
+    "rarity": "3성",
+    "released": "2025.08.28",
+    "skills": [
+      {
+        "name": "1스킬 베어 무너뜨리리",
+        "sin": "sloth",
+        "attack": "slash",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 월도격 [月刀擊]",
+        "sin": "envy",
+        "attack": "slash",
+        "base": 4,
+        "coins": 2,
+        "power": 5
+      },
+      {
+        "name": "3스킬 선봉주파",
+        "sin": "gluttony",
+        "attack": "slash",
+        "base": 5,
+        "coins": 3,
+        "power": 4
+      }
+    ],
+    "extraSkills": [
+      {
+        "name": "3스킬(추가1) 흑풍마각월참 [黑風馬脚月斬]",
+        "sin": "gluttony",
+        "attack": "slash",
+        "base": 5,
+        "coins": 4,
+        "power": 3
+      }
+    ]
+  },
+  {
+    "id": "idt-12d73202",
+    "sinner": "yisang",
+    "name": "거미집 검지 아비",
+    "rarity": "3성",
+    "released": "2026.02.19",
+    "skills": [
+      {
+        "name": "1스킬 얼어붙은 피를 삼백삼십 휘감아",
+        "sin": "gluttony",
+        "attack": "blunt",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 소리 없이 손뼉 쳐 즐기고, 목소리 없이 슬피 꿰뚫어",
+        "sin": "pride",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 3,
+        "power": 4
+      },
+      {
+        "name": "3스킬 날 세워 칼을 웃거라, 낙엽 향 나듯 폭포를 울거라",
+        "sin": "gloom",
+        "attack": "slash",
+        "base": 4,
+        "coins": 4,
+        "power": 3
+      }
+    ],
+    "extraSkills": [
+      {
+        "name": "3스킬(추가1) Furioso-Replica",
+        "sin": "wrath",
+        "attack": "slash",
+        "base": 3,
+        "coins": 9,
+        "power": 3
+      }
+    ]
+  },
+  {
+    "id": "idt-920cb0b5",
+    "sinner": "yisang",
+    "name": "LCE E.G.O::차원찢개",
+    "rarity": "3성",
+    "released": "2026.07.23",
+    "skills": [
+      {
+        "name": "1스킬 차원 베기",
+        "sin": "pride",
+        "attack": "slash",
+        "base": 6,
+        "coins": 1,
+        "power": 7
+      },
+      {
+        "name": "2스킬 연속 차원 베기",
+        "sin": "gluttony",
+        "attack": "slash",
+        "base": 4,
+        "coins": 2,
+        "power": 6
+      },
+      {
+        "name": "3스킬 공간 절단",
+        "sin": "envy",
+        "attack": "slash",
+        "base": 5,
+        "coins": 3,
+        "power": 4
+      }
+    ],
+    "extraSkills": [
+      {
+        "name": "3스킬(추가1) 사차각 왜곡 시계열 절단",
+        "sin": "envy",
+        "attack": "slash",
+        "base": 5,
+        "coins": 4,
+        "power": 3
+      }
+    ]
+  },
+  {
+    "id": "idt-82c00f4c",
+    "sinner": "yisang",
+    "name": "오트쿠튀르::르누아르 B3F 건조장",
+    "rarity": "3성",
+    "released": "2026.11.26",
+    "skills": [
+      {
+        "name": "1스킬 가죽 뜯기",
+        "sin": "gluttony",
+        "attack": "blunt",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 스플리팅",
+        "sin": "gloom",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 3,
+        "power": 4
+      },
+      {
+        "name": "3스킬 원죄적 뇌유 텀블링",
+        "sin": "sloth",
+        "attack": "blunt",
+        "base": 5,
+        "coins": 3,
+        "power": 4
+      }
+    ],
+    "extraSkills": [
+      {
+        "name": "3스킬(추가1) 퍼니싱 버니싱 피니싱",
+        "sin": "sloth",
+        "attack": "blunt",
+        "base": 12,
+        "coins": 1,
+        "power": 14
+      }
+    ]
+  },
+  {
+    "id": "idt-abec1f21",
+    "sinner": "faust",
+    "name": "LCB 수감자",
+    "rarity": "1성",
+    "released": "2023.02.27",
+    "skills": [
+      {
+        "name": "1스킬 내려베기",
+        "sin": "pride",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 1,
+        "power": 7
+      },
+      {
+        "name": "2스킬 올려베기",
+        "sin": "sloth",
+        "attack": "blunt",
+        "base": 5,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "3스킬 후벼찌르기",
+        "sin": "gluttony",
+        "attack": "pierce",
+        "base": 7,
+        "coins": 2,
+        "power": 2
+      }
+    ]
+  },
+  {
+    "id": "idt-21aadf74",
+    "sinner": "faust",
+    "name": "W사 2등급 정리 요원",
+    "rarity": "2성",
+    "released": "2023.02.27",
+    "skills": [
+      {
+        "name": "1스킬 에너지 순환",
+        "sin": "envy",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 1,
+        "power": 8
+      },
+      {
+        "name": "2스킬 도약",
+        "sin": "gloom",
+        "attack": "blunt",
+        "base": 6,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "3스킬 과충전",
+        "sin": "wrath",
+        "attack": "blunt",
+        "base": 6,
+        "coins": 3,
+        "power": 3
+      }
+    ]
+  },
+  {
+    "id": "idt-7159303b",
+    "sinner": "faust",
+    "name": "살아남은 로보토미 직원",
+    "rarity": "2성",
+    "released": "2023.02.27",
+    "skills": [
+      {
+        "name": "1스킬 단격",
+        "sin": "lust",
+        "attack": "slash",
+        "base": 3,
+        "coins": 1,
+        "power": 8
+      },
+      {
+        "name": "2스킬 깊게베기",
+        "sin": "gloom",
+        "attack": "pierce",
+        "base": 5,
+        "coins": 3,
+        "power": 3
+      },
+      {
+        "name": "3스킬 기회 노리기",
+        "sin": "envy",
+        "attack": "slash",
+        "base": 4,
+        "coins": 2,
+        "power": 8
+      }
+    ]
+  },
+  {
+    "id": "idt-d037194e",
+    "sinner": "faust",
+    "name": "쥐는 자",
+    "rarity": "3성",
+    "released": "2023.03.23",
+    "skills": [
+      {
+        "name": "1스킬 광소",
+        "sin": "envy",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 2,
+        "power": 3
+      },
+      {
+        "name": "2스킬 쥐어짐",
+        "sin": "lust",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 3,
+        "power": 4
+      },
+      {
+        "name": "3스킬 처단",
+        "sin": "pride",
+        "attack": "blunt",
+        "base": 6,
+        "coins": 3,
+        "power": 2
+      }
+    ]
+  },
+  {
+    "id": "idt-a9fa12d7",
+    "sinner": "faust",
+    "name": "남부 츠바이 협회 4과",
+    "rarity": "2성",
+    "released": "2023.08.10",
+    "skills": [
+      {
+        "name": "1스킬 순찰",
+        "sin": "envy",
+        "attack": "pierce",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 고객 경호",
+        "sin": "gloom",
+        "attack": "slash",
+        "base": 4,
+        "coins": 3,
+        "power": 3
+      },
+      {
+        "name": "3스킬 치안 수호",
+        "sin": "lust",
+        "attack": "slash",
+        "base": 6,
+        "coins": 2,
+        "power": 5
+      }
+    ]
+  },
+  {
+    "id": "idt-232282bc",
+    "sinner": "faust",
+    "name": "남부 세븐 협회 4과",
+    "rarity": "3성",
+    "released": "2023.09.07",
+    "skills": [
+      {
+        "name": "1스킬 예측 분석",
+        "sin": "envy",
+        "attack": "slash",
+        "base": 4,
+        "coins": 2,
+        "power": 3
+      },
+      {
+        "name": "2스킬 대상 해체",
+        "sin": "gloom",
+        "attack": "slash",
+        "base": 4,
+        "coins": 3,
+        "power": 4
+      },
+      {
+        "name": "3스킬 프로파일링",
+        "sin": "gluttony",
+        "attack": "slash",
+        "base": 5,
+        "coins": 3,
+        "power": 4
+      }
+    ]
+  },
+  {
+    "id": "idt-8478e7da",
+    "sinner": "faust",
+    "name": "로보토미 E.G.O::후회",
+    "rarity": "3성",
+    "released": "2023.10.26",
+    "skills": [
+      {
+        "name": "1스킬 조여오는 구속구",
+        "sin": "sloth",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 1,
+        "power": 7
+      },
+      {
+        "name": "2스킬 금속성 울림",
+        "sin": "pride",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 3,
+        "power": 4
+      },
+      {
+        "name": "3스킬 풀려난 폭력성",
+        "sin": "wrath",
+        "attack": "blunt",
+        "base": 3,
+        "coins": 3,
+        "power": 5
+      }
+    ]
+  },
+  {
+    "id": "idt-f25b0bfe",
+    "sinner": "faust",
+    "name": "검계 살수",
+    "rarity": "3성",
+    "released": "2024.02.22",
+    "skills": [
+      {
+        "name": "1스킬 월하검무",
+        "sin": "sloth",
+        "attack": "slash",
+        "base": 3,
+        "coins": 3,
+        "power": 2
+      },
+      {
+        "name": "2스킬 자법",
+        "sin": "pride",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 2,
+        "power": 6
+      },
+      {
+        "name": "3스킬 흩날리는 홍매화",
+        "sin": "gloom",
+        "attack": "slash",
+        "base": 5,
+        "coins": 2,
+        "power": 6
+      }
+    ]
+  },
+  {
+    "id": "idt-6edf2ee1",
+    "sinner": "faust",
+    "name": "워더링하이츠 버틀러",
+    "rarity": "2성",
+    "released": "2024.04.04",
+    "skills": [
+      {
+        "name": "1스킬 압수",
+        "sin": "gloom",
+        "attack": "slash",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 불청객 맞이",
+        "sin": "lust",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 2,
+        "power": 5
+      },
+      {
+        "name": "3스킬 접객도 4식 봉심",
+        "sin": "wrath",
+        "attack": "slash",
+        "base": 4,
+        "coins": 4,
+        "power": 2
+      }
+    ]
+  },
+  {
+    "id": "idt-dace48db",
+    "sinner": "faust",
+    "name": "멀티크랙 사무소 대표",
+    "rarity": "3성",
+    "released": "2024.08.08",
+    "skills": [
+      {
+        "name": "1스킬 40Y-3 가동",
+        "sin": "lust",
+        "attack": "slash",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 충전 역류",
+        "sin": "envy",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 3,
+        "power": 4
+      },
+      {
+        "name": "3스킬 40Y-3 충전",
+        "sin": "gloom",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 4,
+        "power": 3
+      }
+    ]
+  },
+  {
+    "id": "idt-54a5c1c9",
+    "sinner": "faust",
+    "name": "LCE E.G.O::홍염살",
+    "rarity": "3성",
+    "released": "2025.01.23",
+    "skills": [
+      {
+        "name": "1스킬 착화",
+        "sin": "sloth",
+        "attack": "blunt",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 E.G.O 홍염살 전개",
+        "sin": "pride",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 3,
+        "power": 4
+      },
+      {
+        "name": "3스킬 불에 끌리는 마음으로",
+        "sin": "wrath",
+        "attack": "blunt",
+        "base": 5,
+        "coins": 3,
+        "power": 4
+      }
+    ],
+    "extraSkills": [
+      {
+        "name": "3스킬(추가1) 홍염살 최대 감응 【열화침식】",
+        "sin": "wrath",
+        "attack": "blunt",
+        "base": 5,
+        "coins": 3,
+        "power": 4
+      }
+    ]
+  },
+  {
+    "id": "idt-6d511ac5",
+    "sinner": "faust",
+    "name": "흑수 - 묘 필두",
+    "rarity": "3성",
+    "released": "2025.05.22",
+    "skills": [
+      {
+        "name": "1스킬 순보",
+        "sin": "sloth",
+        "attack": "slash",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 길을 뚫겠습니다, 주군.",
+        "sin": "pride",
+        "attack": "slash",
+        "base": 4,
+        "coins": 2,
+        "power": 6
+      },
+      {
+        "name": "3스킬 눈으로도 귀로도 쫓지 못하게.",
+        "sin": "gluttony",
+        "attack": "slash",
+        "base": 5,
+        "coins": 3,
+        "power": 4
+      }
+    ],
+    "extraSkills": [
+      {
+        "name": "3스킬(추가1) 흑수 묘 오의 - 운해현현",
+        "sin": "gluttony",
+        "attack": "slash",
+        "base": 5,
+        "coins": 3,
+        "power": 4
+      }
+    ]
+  },
+  {
+    "id": "idt-27d67b10",
+    "sinner": "faust",
+    "name": "동부 시 협회 3과",
+    "rarity": "3성",
+    "released": "2025.10.09",
+    "skills": [
+      {
+        "name": "1스킬 베어내기",
+        "sin": "wrath",
+        "attack": "slash",
+        "base": 4,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 거리 확보",
+        "sin": "pride",
+        "attack": "slash",
+        "base": 4,
+        "coins": 3,
+        "power": 4
+      },
+      {
+        "name": "3스킬 궁섬【弓閃】",
+        "sin": "lust",
+        "attack": "slash",
+        "base": 4,
+        "coins": 4,
+        "power": 3
+      }
+    ],
+    "extraSkills": [
+      {
+        "name": "3스킬(추가1) 섬궁【閃弓】",
+        "sin": "lust",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 1,
+        "power": 4
+      }
+    ]
+  },
+  {
+    "id": "idt-cc4001fd",
+    "sinner": "faust",
+    "name": "검지 수행자:【쪽지】",
+    "rarity": "3성",
+    "released": "2025.12.31",
+    "skills": [
+      {
+        "name": "1스킬 지령에 따라, 확실하게",
+        "sin": "sloth",
+        "attack": "slash",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 지령을 수행하며 수행합니다",
+        "sin": "pride",
+        "attack": "slash",
+        "base": 4,
+        "coins": 3,
+        "power": 4
+      },
+      {
+        "name": "3스킬 지령에 따라 당신을 처단하겠습니다.",
+        "sin": "gloom",
+        "attack": "slash",
+        "base": 5,
+        "coins": 3,
+        "power": 4
+      }
+    ]
+  },
+  {
+    "id": "idt-124506e0",
+    "sinner": "faust",
+    "name": "거미집 약지 제자",
+    "rarity": "3성",
+    "released": "2026.04.02",
+    "skills": [
+      {
+        "name": "1스킬 도축 - 갈비뼈",
+        "sin": "gluttony",
+        "attack": "slash",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 파시아가 굶주렸어",
+        "sin": "envy",
+        "attack": "slash",
+        "base": 4,
+        "coins": 3,
+        "power": 4
+      },
+      {
+        "name": "3스킬 억압당한 육체",
+        "sin": "lust",
+        "attack": "slash",
+        "base": 4,
+        "coins": 4,
+        "power": 3
+      }
+    ],
+    "extraSkills": [
+      {
+        "name": "1스킬(추가1) 도축 - 갈비뼈",
+        "sin": "gluttony",
+        "attack": "slash",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬(추가1) 파시아 식사 시간이네요",
+        "sin": "envy",
+        "attack": "slash",
+        "base": 4,
+        "coins": 3,
+        "power": 4
+      },
+      {
+        "name": "3스킬(추가1) 억압당한 육체의 해방",
+        "sin": "lust",
+        "attack": "slash",
+        "base": 4,
+        "coins": 4,
+        "power": 3
+      }
+    ]
+  },
+  {
+    "id": "idt-93378664",
+    "sinner": "faust",
+    "name": "새벽 사무소 해결사",
+    "rarity": "3성",
+    "released": "2026.07.09",
+    "skills": [
+      {
+        "name": "1스킬 여명의 섬광",
+        "sin": "pride",
+        "attack": "slash",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 나비 베기",
+        "sin": "sloth",
+        "attack": "slash",
+        "base": 4,
+        "coins": 2,
+        "power": 6
+      },
+      {
+        "name": "3스킬 사출",
+        "sin": "wrath",
+        "attack": "slash",
+        "base": 5,
+        "coins": 3,
+        "power": 4
+      }
+    ],
+    "extraSkills": [
+      {
+        "name": "1스킬(추가1) 연계",
+        "sin": "gluttony",
+        "attack": "slash",
+        "base": 4,
+        "coins": 2,
+        "power": 3
+      },
+      {
+        "name": "3스킬(추가1) 사출-정오",
+        "sin": "wrath",
+        "attack": "slash",
+        "base": 5,
+        "coins": 3,
+        "power": 4
+      }
+    ]
+  },
+  {
+    "id": "idt-9c246731",
+    "sinner": "donquixote",
+    "name": "LCB 수감자",
+    "rarity": "1성",
+    "released": "2023.02.27",
+    "skills": [
+      {
+        "name": "1스킬 찌르기",
+        "sin": "lust",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 1,
+        "power": 7
+      },
+      {
+        "name": "2스킬 모아 찌르기",
+        "sin": "envy",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 1,
+        "power": 12
+      },
+      {
+        "name": "3스킬 정의를 위해!",
+        "sin": "gluttony",
+        "attack": "pierce",
+        "base": 3,
+        "coins": 3,
+        "power": 3
+      }
+    ]
+  },
+  {
+    "id": "idt-fd095adf",
+    "sinner": "donquixote",
+    "name": "남부 시 협회 5과 부장",
+    "rarity": "2성",
+    "released": "2023.02.27",
+    "skills": [
+      {
+        "name": "1스킬 숨고르기",
+        "sin": "wrath",
+        "attack": "slash",
+        "base": 4,
+        "coins": 1,
+        "power": 7
+      },
+      {
+        "name": "2스킬 이격",
+        "sin": "envy",
+        "attack": "slash",
+        "base": 4,
+        "coins": 2,
+        "power": 6
+      },
+      {
+        "name": "3스킬 과호흡",
+        "sin": "lust",
+        "attack": "slash",
+        "base": 4,
+        "coins": 1,
+        "power": 21
+      }
+    ]
+  },
+  {
+    "id": "idt-b48bae2f",
+    "sinner": "donquixote",
+    "name": "W사 3등급 정리 요원",
+    "rarity": "3성",
+    "released": "2023.02.27",
+    "skills": [
+      {
+        "name": "1스킬 절단",
+        "sin": "sloth",
+        "attack": "slash",
+        "base": 5,
+        "coins": 1,
+        "power": 6
+      },
+      {
+        "name": "2스킬 도약",
+        "sin": "gloom",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 3,
+        "power": 4
+      },
+      {
+        "name": "3스킬 공간 절단",
+        "sin": "envy",
+        "attack": "slash",
+        "base": 1,
+        "coins": 5,
+        "power": 2
+      }
+    ]
+  },
+  {
+    "id": "idt-49d89210",
+    "sinner": "donquixote",
+    "name": "N사 중간 망치",
+    "rarity": "2성",
+    "released": "2023.05.04",
+    "skills": [
+      {
+        "name": "1스킬 올곧은 정화",
+        "sin": "lust",
+        "attack": "pierce",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 집행!",
+        "sin": "gluttony",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 1,
+        "power": 12
+      },
+      {
+        "name": "3스킬 광적인 심판",
+        "sin": "wrath",
+        "attack": "blunt",
+        "base": 5,
+        "coins": 3,
+        "power": 3
+      }
+    ]
+  },
+  {
+    "id": "idt-90f5aa4a",
+    "sinner": "donquixote",
+    "name": "남부 섕크 협회 5과 부장",
+    "rarity": "3성",
+    "released": "2023.07.20",
+    "skills": [
+      {
+        "name": "1스킬 르미즈",
+        "sin": "lust",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 2,
+        "power": 3
+      },
+      {
+        "name": "2스킬 플레쉬",
+        "sin": "gloom",
+        "attack": "pierce",
+        "base": 5,
+        "coins": 2,
+        "power": 5
+      },
+      {
+        "name": "3스킬 살뤼!",
+        "sin": "pride",
+        "attack": "pierce",
+        "base": 6,
+        "coins": 2,
+        "power": 6
+      }
+    ]
+  },
+  {
+    "id": "idt-5562a34e",
+    "sinner": "donquixote",
+    "name": "중지 작은 아우",
+    "rarity": "3성",
+    "released": "2023.11.23",
+    "skills": [
+      {
+        "name": "1스킬 장부 확인",
+        "sin": "wrath",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 2,
+        "power": 3
+      },
+      {
+        "name": "2스킬 의리 증명",
+        "sin": "envy",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 2,
+        "power": 6
+      },
+      {
+        "name": "3스킬 정의로운 앙갚음",
+        "sin": "pride",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 4,
+        "power": 3
+      }
+    ]
+  },
+  {
+    "id": "idt-92338529",
+    "sinner": "donquixote",
+    "name": "로보토미 E.G.O::초롱",
+    "rarity": "2성",
+    "released": "2024.01.11",
+    "skills": [
+      {
+        "name": "1스킬 씹어주겠네!",
+        "sin": "gluttony",
+        "attack": "slash",
+        "base": 5,
+        "coins": 1,
+        "power": 7
+      },
+      {
+        "name": "2스킬 발광 미끼",
+        "sin": "lust",
+        "attack": "slash",
+        "base": 4,
+        "coins": 3,
+        "power": 3
+      },
+      {
+        "name": "3스킬 빙글빙글 냠냠냠!",
+        "sin": "gloom",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 3,
+        "power": 3
+      }
+    ]
+  },
+  {
+    "id": "idt-a23bc6b9",
+    "sinner": "donquixote",
+    "name": "검계 살수",
+    "rarity": "2성",
+    "released": "2024.02.22",
+    "skills": [
+      {
+        "name": "1스킬 발검",
+        "sin": "pride",
+        "attack": "pierce",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 검궤",
+        "sin": "envy",
+        "attack": "slash",
+        "base": 4,
+        "coins": 2,
+        "power": 5
+      },
+      {
+        "name": "3스킬 잘가시게!",
+        "sin": "sloth",
+        "attack": "slash",
+        "base": 4,
+        "coins": 3,
+        "power": 3
+      }
+    ]
+  },
+  {
+    "id": "idt-f78af746",
+    "sinner": "donquixote",
+    "name": "T사 3등급 징수직 직원",
+    "rarity": "3성",
+    "released": "2024.06.27",
+    "skills": [
+      {
+        "name": "1스킬 징수 준비를 하지",
+        "sin": "gluttony",
+        "attack": "blunt",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 T사제 가속 절단기",
+        "sin": "pride",
+        "attack": "slash",
+        "base": 4,
+        "coins": 3,
+        "power": 4
+      },
+      {
+        "name": "3스킬 거기 멈추도록!",
+        "sin": "sloth",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 4,
+        "power": 3
+      }
+    ]
+  },
+  {
+    "id": "idt-3ee2f0f5",
+    "sinner": "donquixote",
+    "name": "라만차랜드 실장",
+    "rarity": "3성",
+    "released": "2024.12.12",
+    "skills": [
+      {
+        "name": "1스킬 참는 것은 끝이다",
+        "sin": "sloth",
+        "attack": "pierce",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 원하는대로 펼쳐라",
+        "sin": "wrath",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 2,
+        "power": 6
+      },
+      {
+        "name": "3스킬 꿰뚫겠습니다",
+        "sin": "lust",
+        "attack": "pierce",
+        "base": 5,
+        "coins": 3,
+        "power": 4
+      }
+    ],
+    "extraSkills": [
+      {
+        "name": "1스킬(추가1) 아류 산초 경혈 6식 - 채찍",
+        "sin": "sloth",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 3,
+        "power": 3
+      },
+      {
+        "name": "2스킬(추가1) 아류 산초 경혈 8식 - 갈라지도록",
+        "sin": "wrath",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 3,
+        "power": 3
+      },
+      {
+        "name": "3스킬(추가1) 산초류 경혈 오의 - 라 샹그레",
+        "sin": "lust",
+        "attack": "pierce",
+        "base": 5,
+        "coins": 4,
+        "power": 5
+      }
+    ]
+  },
+  {
+    "id": "idt-16a97a73",
+    "sinner": "donquixote",
+    "name": "동부 섕크 협회 3과",
+    "rarity": "3성",
+    "released": "2025.03.06",
+    "skills": [
+      {
+        "name": "1스킬 발경",
+        "sin": "gluttony",
+        "attack": "pierce",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 초염장",
+        "sin": "wrath",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 3,
+        "power": 4
+      },
+      {
+        "name": "3스킬 한 수 부탁드리겠네",
+        "sin": "pride",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 4,
+        "power": 3
+      }
+    ]
+  },
+  {
+    "id": "idt-7cca3df3",
+    "sinner": "donquixote",
+    "name": "로보토미 E.G.O::사랑과 증오의 이름으로",
+    "rarity": "3성",
+    "released": "2025.07.17",
+    "skills": [
+      {
+        "name": "1스킬 관리자 나리의 명에 따라 등장!",
+        "sin": "wrath",
+        "attack": "blunt",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 사랑으로! 욥!",
+        "sin": "envy",
+        "attack": "blunt",
+        "base": 6,
+        "coins": 2,
+        "power": 5
+      },
+      {
+        "name": "3스킬 아르카나 비트!! / 마이너 아르카나 슬레이브!!!",
+        "sin": "envy",
+        "attack": "blunt",
+        "base": 5,
+        "coins": 3,
+        "power": 4
+      }
+    ],
+    "extraSkills": [
+      {
+        "name": "1스킬(추가1) 악당은... 어디있어....?",
+        "sin": "wrath",
+        "attack": "blunt",
+        "base": 12,
+        "coins": 2,
+        "power": -4
+      },
+      {
+        "name": "2스킬(추가1) 내 머릿속에서 나가줘...",
+        "sin": "envy",
+        "attack": "blunt",
+        "base": 15,
+        "coins": 2,
+        "power": -6
+      },
+      {
+        "name": "3스킬(추가1) 리버스드 비트 / 리버스드 아르카나 슬레이브",
+        "sin": "envy",
+        "attack": "blunt",
+        "base": 20,
+        "coins": 3,
+        "power": -6
+      }
+    ]
+  },
+  {
+    "id": "idt-86615885",
+    "sinner": "donquixote",
+    "name": "흑수 - 미",
+    "rarity": "3성",
+    "released": "2025.11.20",
+    "skills": [
+      {
+        "name": "1스킬 돌파",
+        "sin": "lust",
+        "attack": "blunt",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 파죽지세",
+        "sin": "gluttony",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 3,
+        "power": 4
+      },
+      {
+        "name": "3스킬 파쇄각 [破碎角]",
+        "sin": "gloom",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 4,
+        "power": 3
+      }
+    ]
+  },
+  {
+    "id": "idt-3e0280a3",
+    "sinner": "donquixote",
+    "name": "검지 대행자 - 개화 E.G.O::대행",
+    "rarity": "3성",
+    "released": "2026.01.08",
+    "skills": [
+      {
+        "name": "1스킬 머리 으깨기",
+        "sin": "lust",
+        "attack": "blunt",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 조,조용히 하시게",
+        "sin": "pride",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 3,
+        "power": 4
+      },
+      {
+        "name": "3스킬 빠,빨리 지령을 수행해야만…",
+        "sin": "gloom",
+        "attack": "blunt",
+        "base": 6,
+        "coins": 2,
+        "power": 6
+      }
+    ],
+    "extraSkills": [
+      {
+        "name": "1스킬(추가1) 이 손으로 대신…",
+        "sin": "lust",
+        "attack": "slash",
+        "base": 4,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬(추가1) 대행: 새기기",
+        "sin": "pride",
+        "attack": "slash",
+        "base": 5,
+        "coins": 3,
+        "power": 4
+      },
+      {
+        "name": "3스킬(추가1) 대행: 말살",
+        "sin": "gloom",
+        "attack": "slash",
+        "base": 5,
+        "coins": 4,
+        "power": 3
+      }
+    ]
+  },
+  {
+    "id": "idt-7cd089bd",
+    "sinner": "donquixote",
+    "name": "오트쿠튀르::르누아르 브랜드 매니저",
+    "rarity": "3성",
+    "released": "2026.10.01",
+    "skills": [
+      {
+        "name": "1스킬 못 박히라",
+        "sin": "pride",
+        "attack": "blunt",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 못 생기라",
+        "sin": "envy",
+        "attack": "blunt",
+        "base": 6,
+        "coins": 2,
+        "power": 5
+      },
+      {
+        "name": "3스킬 탄생을 끊으리라!",
+        "sin": "sloth",
+        "attack": "blunt",
+        "base": 5,
+        "coins": 3,
+        "power": 4
+      }
+    ],
+    "extraSkills": [
+      {
+        "name": "1스킬(추가1) 심판!",
+        "sin": "pride",
+        "attack": "blunt",
+        "base": 6,
+        "coins": 1,
+        "power": 4
+      },
+      {
+        "name": "3스킬(추가1) 거듭 내리쳐, 탄생을 끊으리라!",
+        "sin": "sloth",
+        "attack": "blunt",
+        "base": 6,
+        "coins": 3,
+        "power": 4
+      }
+    ]
+  },
+  {
+    "id": "idt-04a07b4e",
+    "sinner": "donquixote",
+    "name": "쐐기 사무소 해결사",
+    "rarity": "3성",
+    "released": "2026.11.12",
+    "skills": [
+      {
+        "name": "1스킬 격돌",
+        "sin": "sloth",
+        "attack": "pierce",
+        "base": 6,
+        "coins": 1,
+        "power": 7
+      },
+      {
+        "name": "2스킬 빈틈 노리기",
+        "sin": "gluttony",
+        "attack": "pierce",
+        "base": 5,
+        "coins": 2,
+        "power": 6
+      },
+      {
+        "name": "3스킬 창 휩쓸기",
+        "sin": "pride",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 3,
+        "power": 5
+      }
+    ],
+    "extraSkills": [
+      {
+        "name": "3스킬(추가1) 빈틈 없이 확실하게 꿰뚫어주지",
+        "sin": "pride",
+        "attack": "pierce",
+        "base": 5,
+        "coins": 3,
+        "power": 5
+      }
+    ]
+  },
+  {
+    "id": "idt-a5494594",
+    "sinner": "ryoshu",
+    "name": "LCB 수감자",
+    "rarity": "1성",
+    "released": "2023.02.27",
+    "skills": [
+      {
+        "name": "1스킬 칠하기",
+        "sin": "gluttony",
+        "attack": "slash",
+        "base": 4,
+        "coins": 1,
+        "power": 7
+      },
+      {
+        "name": "2스킬 흩뿌리기",
+        "sin": "lust",
+        "attack": "slash",
+        "base": 4,
+        "coins": 2,
+        "power": 5
+      },
+      {
+        "name": "3스킬 그려내기",
+        "sin": "pride",
+        "attack": "slash",
+        "base": 5,
+        "coins": 3,
+        "power": 3
+      }
+    ]
+  },
+  {
+    "id": "idt-e5a199bf",
+    "sinner": "ryoshu",
+    "name": "남부 세븐 협회 6과",
+    "rarity": "2성",
+    "released": "2023.02.27",
+    "skills": [
+      {
+        "name": "1스킬 슬래시",
+        "sin": "sloth",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 1,
+        "power": 8
+      },
+      {
+        "name": "2스킬 어퍼 슬래시",
+        "sin": "pride",
+        "attack": "slash",
+        "base": 4,
+        "coins": 1,
+        "power": 14
+      },
+      {
+        "name": "3스킬 스워시",
+        "sin": "gluttony",
+        "attack": "slash",
+        "base": 4,
+        "coins": 3,
+        "power": 5
+      }
+    ]
+  },
+  {
+    "id": "idt-8e0a0404",
+    "sinner": "ryoshu",
+    "name": "흑운회 와카슈",
+    "rarity": "3성",
+    "released": "2023.02.27",
+    "skills": [
+      {
+        "name": "1스킬 발경",
+        "sin": "gluttony",
+        "attack": "pierce",
+        "base": 5,
+        "coins": 1,
+        "power": 6
+      },
+      {
+        "name": "2스킬 뒷처리",
+        "sin": "pride",
+        "attack": "pierce",
+        "base": 5,
+        "coins": 2,
+        "power": 5
+      },
+      {
+        "name": "3스킬 구름 휘젓기",
+        "sin": "lust",
+        "attack": "pierce",
+        "base": 8,
+        "coins": 2,
+        "power": 4
+      }
+    ]
+  },
+  {
+    "id": "idt-a0ad2b6a",
+    "sinner": "ryoshu",
+    "name": "료.고.파. 주방장",
+    "rarity": "3성",
+    "released": "2023.04.20",
+    "skills": [
+      {
+        "name": "1스킬 요.준",
+        "sin": "wrath",
+        "attack": "slash",
+        "base": 4,
+        "coins": 2,
+        "power": 3
+      },
+      {
+        "name": "2스킬 재.사",
+        "sin": "envy",
+        "attack": "pierce",
+        "base": 3,
+        "coins": 3,
+        "power": 5
+      },
+      {
+        "name": "3스킬 무엇이든 요리할 수 있지",
+        "sin": "lust",
+        "attack": "slash",
+        "base": 3,
+        "coins": 4,
+        "power": 3
+      }
+    ]
+  },
+  {
+    "id": "idt-2d108675",
+    "sinner": "ryoshu",
+    "name": "W사 3등급 정리 요원",
+    "rarity": "3성",
+    "released": "2023.08.24",
+    "skills": [
+      {
+        "name": "1스킬 에.순",
+        "sin": "lust",
+        "attack": "slash",
+        "base": 3,
+        "coins": 3,
+        "power": 2
+      },
+      {
+        "name": "2스킬 도약",
+        "sin": "pride",
+        "attack": "slash",
+        "base": 2,
+        "coins": 3,
+        "power": 5
+      },
+      {
+        "name": "3스킬 차.마.공.절",
+        "sin": "envy",
+        "attack": "slash",
+        "base": 3,
+        "coins": 4,
+        "power": 2
+      }
+    ]
+  },
+  {
+    "id": "idt-a982ff44",
+    "sinner": "ryoshu",
+    "name": "LCCB 대리",
+    "rarity": "2성",
+    "released": "2023.11.16",
+    "skills": [
+      {
+        "name": "1스킬 밀치기",
+        "sin": "lust",
+        "attack": "blunt",
+        "base": 5,
+        "coins": 1,
+        "power": 5
+      },
+      {
+        "name": "2스킬 타.무",
+        "sin": "gluttony",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 2,
+        "power": 5
+      },
+      {
+        "name": "3스킬 대.박",
+        "sin": "pride",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 3,
+        "power": 3
+      }
+    ]
+  },
+  {
+    "id": "idt-35fac9c4",
+    "sinner": "ryoshu",
+    "name": "남부 리우 협회 4과",
+    "rarity": "2성",
+    "released": "2024.03.07",
+    "skills": [
+      {
+        "name": "1스킬 전면전",
+        "sin": "gluttony",
+        "attack": "slash",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 염수격",
+        "sin": "wrath",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 2,
+        "power": 5
+      },
+      {
+        "name": "3스킬 염절",
+        "sin": "lust",
+        "attack": "slash",
+        "base": 4,
+        "coins": 4,
+        "power": 2
+      }
+    ]
+  },
+  {
+    "id": "idt-8c41f572",
+    "sinner": "ryoshu",
+    "name": "에드가 가문 치프 버틀러",
+    "rarity": "3성",
+    "released": "2024.04.18",
+    "skills": [
+      {
+        "name": "1스킬 응접도 1식 사냥",
+        "sin": "lust",
+        "attack": "slash",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 응접도 제 7식 포착",
+        "sin": "pride",
+        "attack": "slash",
+        "base": 4,
+        "coins": 2,
+        "power": 6
+      },
+      {
+        "name": "3스킬 응접도 제 2식 모.분",
+        "sin": "wrath",
+        "attack": "slash",
+        "base": 4,
+        "coins": 2,
+        "power": 7
+      }
+    ]
+  },
+  {
+    "id": "idt-362c2fad",
+    "sinner": "ryoshu",
+    "name": "20구 유로지비",
+    "rarity": "2성",
+    "released": "2024.06.13",
+    "skills": [
+      {
+        "name": "1스킬 나사빠진 놈들",
+        "sin": "lust",
+        "attack": "blunt",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 압착 태엽 스패너",
+        "sin": "sloth",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 3,
+        "power": 3
+      },
+      {
+        "name": "3스킬 두들기면 고쳐진다",
+        "sin": "gluttony",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 3,
+        "power": 3
+      }
+    ]
+  },
+  {
+    "id": "idt-1b450f90",
+    "sinner": "ryoshu",
+    "name": "로보토미 E.G.O::적안 · 참회",
+    "rarity": "3성",
+    "released": "2024.09.05",
+    "skills": [
+      {
+        "name": "1스킬 둘 다 닥쳐라",
+        "sin": "envy",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 거.대 / 해.바",
+        "sin": "gloom",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 3,
+        "power": 4
+      },
+      {
+        "name": "3스킬 대가리 터트리기",
+        "sin": "lust",
+        "attack": "blunt",
+        "base": 5,
+        "coins": 3,
+        "power": 4
+      }
+    ],
+    "extraSkills": [
+      {
+        "name": "3스킬(추가1) 진심 대가리 터트리기",
+        "sin": "lust",
+        "attack": "blunt",
+        "base": 5,
+        "coins": 3,
+        "power": 4
+      }
+    ]
+  },
+  {
+    "id": "idt-598b65e4",
+    "sinner": "ryoshu",
+    "name": "흑수 - 묘",
+    "rarity": "3성",
+    "released": "2025.03.20",
+    "skills": [
+      {
+        "name": "1스킬 순보",
+        "sin": "lust",
+        "attack": "slash",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 새겨진대로",
+        "sin": "gluttony",
+        "attack": "slash",
+        "base": 4,
+        "coins": 2,
+        "power": 6
+      },
+      {
+        "name": "3스킬 저주가 새겨진 검을 쑤셔주지",
+        "sin": "pride",
+        "attack": "slash",
+        "base": 5,
+        "coins": 3,
+        "power": 4
+      }
+    ]
+  },
+  {
+    "id": "idt-75162481",
+    "sinner": "ryoshu",
+    "name": "N사 E.G.O::경멸, 경외",
+    "rarity": "3성",
+    "released": "2025.09.11",
+    "skills": [
+      {
+        "name": "1스킬 경멸스러운 것",
+        "sin": "envy",
+        "attack": "pierce",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 경외하라",
+        "sin": "wrath",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 2,
+        "power": 6
+      },
+      {
+        "name": "3스킬 경외, 경멸",
+        "sin": "lust",
+        "attack": "pierce",
+        "base": 5,
+        "coins": 3,
+        "power": 4
+      }
+    ],
+    "extraSkills": [
+      {
+        "name": "3스킬(추가1) 경멸 밑으로 쏟아지는 경외의 시선",
+        "sin": "lust",
+        "attack": "pierce",
+        "base": 14,
+        "coins": 1,
+        "power": 14
+      },
+      {
+        "name": "3스킬(추가2) 쏘아내겠소 / 언제든지",
+        "sin": "pride",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 2,
+        "power": 7
+      }
+    ]
+  },
+  {
+    "id": "idt-17497715",
+    "sinner": "ryoshu",
+    "name": "홍원 방랑무사",
+    "rarity": "3성",
+    "released": "2025.12.04",
+    "skills": [
+      {
+        "name": "1스킬 어이, 물러서라",
+        "sin": "gloom",
+        "attack": "pierce",
+        "base": 6,
+        "coins": 1,
+        "power": 7
+      },
+      {
+        "name": "2스킬 명기누골 [銘肌縷骨]",
+        "sin": "gluttony",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 3,
+        "power": 4
+      },
+      {
+        "name": "3스킬 가척아원 [加斥我援]",
+        "sin": "pride",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 4,
+        "power": 3
+      }
+    ]
+  },
+  {
+    "id": "idt-ae90cabf",
+    "sinner": "ryoshu",
+    "name": "로보토미 E.G.O::잔향 · 외로움",
+    "rarity": "3성",
+    "released": "2026.03.05",
+    "skills": [
+      {
+        "name": "1스킬 탕. 탕.",
+        "sin": "sloth",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 공허에 피어나는 향기",
+        "sin": "envy",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 3,
+        "power": 4
+      },
+      {
+        "name": "3스킬 만개",
+        "sin": "gloom",
+        "attack": "pierce",
+        "base": 5,
+        "coins": 3,
+        "power": 4
+      }
+    ],
+    "extraSkills": [
+      {
+        "name": "1스킬(추가1) 멈추지 않는 이야기",
+        "sin": "sloth",
+        "attack": "pierce",
+        "base": 9,
+        "coins": 1,
+        "power": 1
+      },
+      {
+        "name": "3스킬(추가1) 황홀한 종말",
+        "sin": "gloom",
+        "attack": "pierce",
+        "base": 12,
+        "coins": 1,
+        "power": 7
+      }
+    ]
+  },
+  {
+    "id": "idt-e3c72ca0",
+    "sinner": "ryoshu",
+    "name": "거미집의 검",
+    "rarity": "3성",
+    "released": "2026.05.14",
+    "skills": [
+      {
+        "name": "1스킬 삼연 [三連]",
+        "sin": "lust",
+        "attack": "slash",
+        "base": 3,
+        "coins": 3,
+        "power": 3
+      },
+      {
+        "name": "2스킬 삼연 - 잔 [三連 - 殘]",
+        "sin": "pride",
+        "attack": "slash",
+        "base": 4,
+        "coins": 3,
+        "power": 4
+      },
+      {
+        "name": "3스킬 공간참 [空間斬]",
+        "sin": "wrath",
+        "attack": "slash",
+        "base": 10,
+        "coins": 1,
+        "power": 12
+      }
+    ],
+    "extraSkills": [
+      {
+        "name": "1스킬(추가1) 천살 [天殺]",
+        "sin": "wrath",
+        "attack": "slash",
+        "base": 16,
+        "coins": 1,
+        "power": 2
+      },
+      {
+        "name": "2스킬(추가1) 필연쇄 [必然殺]",
+        "sin": "pride",
+        "attack": "slash",
+        "base": 10,
+        "coins": 1,
+        "power": 4
+      },
+      {
+        "name": "3스킬(추가1) 공간참 - 잔 [空間斬 - 殘]",
+        "sin": "wrath",
+        "attack": "slash",
+        "base": 16,
+        "coins": 2,
+        "power": 1
+      },
+      {
+        "name": "3스킬(추가2) 공간참 - 연 [空間斬 - 緣]",
+        "sin": "wrath",
+        "attack": "slash",
+        "base": 14,
+        "coins": 2,
+        "power": 3
+      }
+    ]
+  },
+  {
+    "id": "idt-634aee7d",
+    "sinner": "ryoshu",
+    "name": "오트쿠튀르::르누아르 신발관",
+    "rarity": "3성",
+    "released": "2026.09.17",
+    "skills": [
+      {
+        "name": "1스킬 불결하군",
+        "sin": "envy",
+        "attack": "blunt",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 와서 시착해봐라",
+        "sin": "pride",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 3,
+        "power": 4
+      },
+      {
+        "name": "3스킬 트리플 스탬피드 스티칭",
+        "sin": "sloth",
+        "attack": "blunt",
+        "base": 5,
+        "coins": 3,
+        "power": 4
+      }
+    ],
+    "extraSkills": [
+      {
+        "name": "3스킬(추가1) 원 킥 - 쿠튀르 뮐티플",
+        "sin": "sloth",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 4,
+        "power": 4
+      }
+    ]
+  },
+  {
+    "id": "idt-cf7e9037",
+    "sinner": "meursault",
+    "name": "LCB 수감자",
+    "rarity": "1성",
+    "released": "2023.02.27",
+    "skills": [
+      {
+        "name": "1스킬 원, 투",
+        "sin": "sloth",
+        "attack": "blunt",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 주먹꽂기",
+        "sin": "pride",
+        "attack": "blunt",
+        "base": 6,
+        "coins": 1,
+        "power": 9
+      },
+      {
+        "name": "3스킬 연격",
+        "sin": "gloom",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 4,
+        "power": 2
+      }
+    ]
+  },
+  {
+    "id": "idt-430c3013",
+    "sinner": "meursault",
+    "name": "남부 리우 협회 6과",
+    "rarity": "2성",
+    "released": "2023.02.27",
+    "skills": [
+      {
+        "name": "1스킬 돌파",
+        "sin": "lust",
+        "attack": "blunt",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 진각",
+        "sin": "sloth",
+        "attack": "blunt",
+        "base": 7,
+        "coins": 2,
+        "power": 2
+      },
+      {
+        "name": "3스킬 연무 붕권",
+        "sin": "wrath",
+        "attack": "pierce",
+        "base": 5,
+        "coins": 3,
+        "power": 3
+      }
+    ]
+  },
+  {
+    "id": "idt-f7c0e126",
+    "sinner": "meursault",
+    "name": "W사 2등급 정리 요원",
+    "rarity": "3성",
+    "released": "2023.02.27",
+    "skills": [
+      {
+        "name": "1스킬 절단",
+        "sin": "envy",
+        "attack": "slash",
+        "base": 5,
+        "coins": 1,
+        "power": 6
+      },
+      {
+        "name": "2스킬 에너지 순환",
+        "sin": "gloom",
+        "attack": "slash",
+        "base": 5,
+        "coins": 3,
+        "power": 2
+      },
+      {
+        "name": "3스킬 에너지 교류",
+        "sin": "pride",
+        "attack": "slash",
+        "base": 5,
+        "coins": 4,
+        "power": 2
+      }
+    ]
+  },
+  {
+    "id": "idt-b04ebe78",
+    "sinner": "meursault",
+    "name": "N사 큰 망치",
+    "rarity": "3성",
+    "released": "2023.03.09",
+    "skills": [
+      {
+        "name": "1스킬 꿰뚫기",
+        "sin": "sloth",
+        "attack": "pierce",
+        "base": 5,
+        "coins": 2,
+        "power": 1
+      },
+      {
+        "name": "2스킬 죄를 씻어내노라",
+        "sin": "wrath",
+        "attack": "blunt",
+        "base": 6,
+        "coins": 2,
+        "power": 3
+      },
+      {
+        "name": "3스킬 이단 말살",
+        "sin": "pride",
+        "attack": "pierce",
+        "base": 8,
+        "coins": 2,
+        "power": 3
+      }
+    ]
+  },
+  {
+    "id": "idt-ecb5462e",
+    "sinner": "meursault",
+    "name": "장미스패너 공방 해결사",
+    "rarity": "2성",
+    "released": "2023.06.01",
+    "skills": [
+      {
+        "name": "1스킬 떠맡은 업무 처리",
+        "sin": "gloom",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 1,
+        "power": 6
+      },
+      {
+        "name": "2스킬 강제 휴식",
+        "sin": "pride",
+        "attack": "blunt",
+        "base": 5,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "3스킬 마무리 가속",
+        "sin": "sloth",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 4,
+        "power": 2
+      }
+    ]
+  },
+  {
+    "id": "idt-25511712",
+    "sinner": "meursault",
+    "name": "R사 제 4무리 코뿔소팀",
+    "rarity": "3성",
+    "released": "2023.07.13",
+    "skills": [
+      {
+        "name": "1스킬 육중한 충돌",
+        "sin": "envy",
+        "attack": "blunt",
+        "base": 5,
+        "coins": 1,
+        "power": 6
+      },
+      {
+        "name": "2스킬 부수기",
+        "sin": "gloom",
+        "attack": "slash",
+        "base": 5,
+        "coins": 3,
+        "power": 3
+      },
+      {
+        "name": "3스킬 코뿔소 돌진",
+        "sin": "lust",
+        "attack": "slash",
+        "base": 6,
+        "coins": 3,
+        "power": 3
+      }
+    ]
+  },
+  {
+    "id": "idt-f933f309",
+    "sinner": "meursault",
+    "name": "중지 작은 아우",
+    "rarity": "2성",
+    "released": "2023.11.23",
+    "skills": [
+      {
+        "name": "1스킬 기억한다",
+        "sin": "sloth",
+        "attack": "blunt",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 의리 사슬",
+        "sin": "envy",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 2,
+        "power": 5
+      },
+      {
+        "name": "3스킬 새긴다",
+        "sin": "wrath",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 3,
+        "power": 3
+      }
+    ]
+  },
+  {
+    "id": "idt-8834b93c",
+    "sinner": "meursault",
+    "name": "검계 우두머리",
+    "rarity": "3성",
+    "released": "2024.02.22",
+    "skills": [
+      {
+        "name": "1스킬 발검",
+        "sin": "pride",
+        "attack": "slash",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 자법",
+        "sin": "pride",
+        "attack": "slash",
+        "base": 3,
+        "coins": 3,
+        "power": 5
+      },
+      {
+        "name": "3스킬 육참",
+        "sin": "wrath",
+        "attack": "slash",
+        "base": 20,
+        "coins": 1,
+        "power": -8
+      }
+    ]
+  },
+  {
+    "id": "idt-c9cc4c80",
+    "sinner": "meursault",
+    "name": "데드레빗츠 보스",
+    "rarity": "2성",
+    "released": "2024.03.28",
+    "skills": [
+      {
+        "name": "1스킬 배트치기",
+        "sin": "lust",
+        "attack": "blunt",
+        "base": 5,
+        "coins": 1,
+        "power": 6
+      },
+      {
+        "name": "2스킬 내려박기",
+        "sin": "wrath",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 2,
+        "power": 5
+      },
+      {
+        "name": "3스킬 쏟아내기",
+        "sin": "gluttony",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 4,
+        "power": 2
+      }
+    ]
+  },
+  {
+    "id": "idt-5cd26b94",
+    "sinner": "meursault",
+    "name": "남부 디에치 협회 4과 부장",
+    "rarity": "3성",
+    "released": "2024.07.11",
+    "skills": [
+      {
+        "name": "1스킬 학업 정진",
+        "sin": "gluttony",
+        "attack": "blunt",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 배움의 시간",
+        "sin": "sloth",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 2,
+        "power": 6
+      },
+      {
+        "name": "3스킬 지식 전소",
+        "sin": "gloom",
+        "attack": "blunt",
+        "base": 5,
+        "coins": 3,
+        "power": 4
+      }
+    ]
+  },
+  {
+    "id": "idt-afc75dac",
+    "sinner": "meursault",
+    "name": "서부 섕크 협회 3과",
+    "rarity": "3성",
+    "released": "2024.10.10",
+    "skills": [
+      {
+        "name": "1스킬 알레",
+        "sin": "pride",
+        "attack": "pierce",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 팡트",
+        "sin": "gluttony",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 3,
+        "power": 4
+      },
+      {
+        "name": "3스킬 살뤼",
+        "sin": "gloom",
+        "attack": "pierce",
+        "base": 5,
+        "coins": 3,
+        "power": 4
+      }
+    ]
+  },
+  {
+    "id": "idt-b17b4a0b",
+    "sinner": "meursault",
+    "name": "동부 엄지 카포 IIII",
+    "rarity": "3성",
+    "released": "2025.06.19",
+    "skills": [
+      {
+        "name": "1스킬 이연참-폭 [爆]",
+        "sin": "sloth",
+        "attack": "slash",
+        "base": 4,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 삼연격-폭 [爆]",
+        "sin": "lust",
+        "attack": "slash",
+        "base": 4,
+        "coins": 3,
+        "power": 4
+      },
+      {
+        "name": "3스킬 쾌도난마 [快刀亂麻]",
+        "sin": "wrath",
+        "attack": "blunt",
+        "base": 5,
+        "coins": 3,
+        "power": 4
+      }
+    ],
+    "extraSkills": [
+      {
+        "name": "3스킬(추가1) 초절맹호살격난참 [超絶猛虎殺擊亂斬]",
+        "sin": "wrath",
+        "attack": "blunt",
+        "base": 3,
+        "coins": 5,
+        "power": 3
+      }
+    ]
+  },
+  {
+    "id": "idt-81888fc7",
+    "sinner": "meursault",
+    "name": "라만차랜드 왕자",
+    "rarity": "3성",
+    "released": "2025.10.23",
+    "skills": [
+      {
+        "name": "1스킬 행진 지휘",
+        "sin": "envy",
+        "attack": "slash",
+        "base": 2,
+        "coins": 3,
+        "power": 3
+      },
+      {
+        "name": "2스킬 재건의 의무",
+        "sin": "pride",
+        "attack": "slash",
+        "base": 4,
+        "coins": 2,
+        "power": 6
+      },
+      {
+        "name": "3스킬 피를 굳히고, 나와 당신에게 두른다.",
+        "sin": "lust",
+        "attack": "slash",
+        "base": 4,
+        "coins": 4,
+        "power": 3
+      }
+    ],
+    "extraSkills": [
+      {
+        "name": "3스킬(추가1) 오베르튜레",
+        "sin": "lust",
+        "attack": "slash",
+        "base": 4,
+        "coins": 4,
+        "power": 3
+      }
+    ]
+  },
+  {
+    "id": "idt-31aaea98",
+    "sinner": "meursault",
+    "name": "로보토미 E.G.O::호넷【변조】",
+    "rarity": "3성",
+    "released": "2026.03.05",
+    "skills": [
+      {
+        "name": "1스킬 위협 사격",
+        "sin": "lust",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 E.G.O 변조 - 산탄",
+        "sin": "wrath",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 3,
+        "power": 4
+      },
+      {
+        "name": "3스킬 임상 시험 - 분진 작열",
+        "sin": "wrath",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 4,
+        "power": 3
+      }
+    ]
+  },
+  {
+    "id": "idt-2f3805f9",
+    "sinner": "meursault",
+    "name": "약지 야수파 스튜던트",
+    "rarity": "3성",
+    "released": "2026.04.16",
+    "skills": [
+      {
+        "name": "1스킬 거친 묘사",
+        "sin": "wrath",
+        "attack": "blunt",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 본능적인 휘갈김",
+        "sin": "pride",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 3,
+        "power": 4
+      },
+      {
+        "name": "3스킬 야수파 - 출품작 전개",
+        "sin": "lust",
+        "attack": "blunt",
+        "base": 5,
+        "coins": 3,
+        "power": 4
+      }
+    ]
+  },
+  {
+    "id": "idt-1db79525",
+    "sinner": "honglu",
+    "name": "LCB 수감자",
+    "rarity": "1성",
+    "released": "2023.02.27",
+    "skills": [
+      {
+        "name": "1스킬 내려베기",
+        "sin": "pride",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 1,
+        "power": 7
+      },
+      {
+        "name": "2스킬 이연격",
+        "sin": "sloth",
+        "attack": "slash",
+        "base": 4,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "3스킬 선풍",
+        "sin": "lust",
+        "attack": "blunt",
+        "base": 6,
+        "coins": 2,
+        "power": 4
+      }
+    ]
+  },
+  {
+    "id": "idt-4672b0c0",
+    "sinner": "honglu",
+    "name": "흑운회 와카슈",
+    "rarity": "2성",
+    "released": "2023.02.27",
+    "skills": [
+      {
+        "name": "1스킬 베어내기",
+        "sin": "lust",
+        "attack": "slash",
+        "base": 4,
+        "coins": 1,
+        "power": 7
+      },
+      {
+        "name": "2스킬 구름 절개",
+        "sin": "pride",
+        "attack": "slash",
+        "base": 5,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "3스킬 구름 파열",
+        "sin": "sloth",
+        "attack": "slash",
+        "base": 7,
+        "coins": 3,
+        "power": 2
+      }
+    ]
+  },
+  {
+    "id": "idt-0f36ac1f",
+    "sinner": "honglu",
+    "name": "콩콩이파 두목",
+    "rarity": "3성",
+    "released": "2023.02.27",
+    "skills": [
+      {
+        "name": "1스킬 목 긋기",
+        "sin": "envy",
+        "attack": "slash",
+        "base": 5,
+        "coins": 1,
+        "power": 8
+      },
+      {
+        "name": "2스킬 후비기",
+        "sin": "lust",
+        "attack": "pierce",
+        "base": 3,
+        "coins": 3,
+        "power": 5
+      },
+      {
+        "name": "3스킬 난도질",
+        "sin": "gluttony",
+        "attack": "slash",
+        "base": 5,
+        "coins": 1,
+        "power": 25
+      }
+    ]
+  },
+  {
+    "id": "idt-b7cbb2c3",
+    "sinner": "honglu",
+    "name": "남부 리우 협회 5과",
+    "rarity": "2성",
+    "released": "2023.04.06",
+    "skills": [
+      {
+        "name": "1스킬 몸풀기",
+        "sin": "gloom",
+        "attack": "blunt",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 흐르는 불꽃",
+        "sin": "lust",
+        "attack": "blunt",
+        "base": 6,
+        "coins": 2,
+        "power": 2
+      },
+      {
+        "name": "3스킬 홍염권",
+        "sin": "wrath",
+        "attack": "blunt",
+        "base": 5,
+        "coins": 2,
+        "power": 6
+      }
+    ]
+  },
+  {
+    "id": "idt-b391f48b",
+    "sinner": "honglu",
+    "name": "K사 3등급 적출직 직원",
+    "rarity": "3성",
+    "released": "2023.06.29",
+    "skills": [
+      {
+        "name": "1스킬 침입자 차단",
+        "sin": "pride",
+        "attack": "slash",
+        "base": 5,
+        "coins": 1,
+        "power": 6
+      },
+      {
+        "name": "2스킬 붕괴 칼날",
+        "sin": "gluttony",
+        "attack": "blunt",
+        "base": 6,
+        "coins": 2,
+        "power": 5
+      },
+      {
+        "name": "3스킬 대상 적출",
+        "sin": "sloth",
+        "attack": "slash",
+        "base": 8,
+        "coins": 2,
+        "power": 4
+      }
+    ]
+  },
+  {
+    "id": "idt-998943ed",
+    "sinner": "honglu",
+    "name": "W사 2등급 정리 요원",
+    "rarity": "2성",
+    "released": "2023.08.24",
+    "skills": [
+      {
+        "name": "1스킬 에너지 순환",
+        "sin": "pride",
+        "attack": "pierce",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 정리 지원",
+        "sin": "wrath",
+        "attack": "pierce",
+        "base": 6,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "3스킬 충전 역장 전개",
+        "sin": "gluttony",
+        "attack": "slash",
+        "base": 5,
+        "coins": 3,
+        "power": 4
+      }
+    ]
+  },
+  {
+    "id": "idt-49c90f1a",
+    "sinner": "honglu",
+    "name": "갈고리 사무소 해결사",
+    "rarity": "2성",
+    "released": "2023.10.26",
+    "skills": [
+      {
+        "name": "1스킬 추적",
+        "sin": "wrath",
+        "attack": "pierce",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 먼저 간다",
+        "sin": "lust",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 3,
+        "power": 3
+      },
+      {
+        "name": "3스킬 광란",
+        "sin": "pride",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 4,
+        "power": 2
+      }
+    ]
+  },
+  {
+    "id": "idt-534fd458",
+    "sinner": "honglu",
+    "name": "남부 디에치 협회 4과",
+    "rarity": "3성",
+    "released": "2024.01.25",
+    "skills": [
+      {
+        "name": "1스킬 지식 소모",
+        "sin": "wrath",
+        "attack": "slash",
+        "base": 5,
+        "coins": 1,
+        "power": 5
+      },
+      {
+        "name": "2스킬 열어 젖히기",
+        "sin": "gloom",
+        "attack": "slash",
+        "base": 4,
+        "coins": 3,
+        "power": 4
+      },
+      {
+        "name": "3스킬 순환하는 지식",
+        "sin": "sloth",
+        "attack": "blunt",
+        "base": 5,
+        "coins": 3,
+        "power": 3
+      }
+    ]
+  },
+  {
+    "id": "idt-8de2edd1",
+    "sinner": "honglu",
+    "name": "20구 유로지비",
+    "rarity": "3성",
+    "released": "2024.06.13",
+    "skills": [
+      {
+        "name": "1스킬 추리시작",
+        "sin": "gloom",
+        "attack": "blunt",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 변형 지팡이 호신술",
+        "sin": "sloth",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 3,
+        "power": 4
+      },
+      {
+        "name": "3스킬 범인은 당신이군요!",
+        "sin": "gluttony",
+        "attack": "pierce",
+        "base": 3,
+        "coins": 4,
+        "power": 3
+      }
+    ]
+  },
+  {
+    "id": "idt-0b86df23",
+    "sinner": "honglu",
+    "name": "송곳니 사냥 사무소 해결사",
+    "rarity": "2성",
+    "released": "2024.10.17",
+    "skills": [
+      {
+        "name": "1스킬 내려치기",
+        "sin": "gluttony",
+        "attack": "blunt",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 뼈 부수기",
+        "sin": "pride",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 2,
+        "power": 5
+      },
+      {
+        "name": "3스킬 상쾌한 사냥 마무리",
+        "sin": "wrath",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 3,
+        "power": 3
+      }
+    ]
+  },
+  {
+    "id": "idt-d919d8a5",
+    "sinner": "honglu",
+    "name": "마침표 사무소 대표",
+    "rarity": "3성",
+    "released": "2025.01.09",
+    "skills": [
+      {
+        "name": "1스킬 발사",
+        "sin": "sloth",
+        "attack": "pierce",
+        "base": 3,
+        "coins": 3,
+        "power": 3
+      },
+      {
+        "name": "2스킬 타겟 지정",
+        "sin": "gloom",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 3,
+        "power": 4
+      },
+      {
+        "name": "3스킬 삶의 마침표",
+        "sin": "pride",
+        "attack": "pierce",
+        "base": 7,
+        "coins": 3,
+        "power": 4
+      }
+    ],
+    "extraSkills": [
+      {
+        "name": "1스킬(추가1) 근접 지원",
+        "sin": "pride",
+        "attack": "slash",
+        "base": 5,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬(추가1) 연계: 타겟 지정",
+        "sin": "gloom",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 4,
+        "power": 4
+      },
+      {
+        "name": "3스킬(추가1) 연계: 삶의 마침표",
+        "sin": "pride",
+        "attack": "pierce",
+        "base": 7,
+        "coins": 4,
+        "power": 4
+      }
+    ]
+  },
+  {
+    "id": "idt-90ed29db",
+    "sinner": "honglu",
+    "name": "R사 제 4무리 순록팀",
+    "rarity": "3성",
+    "released": "2025.04.30",
+    "skills": [
+      {
+        "name": "1스킬 에너지 강타",
+        "sin": "gluttony",
+        "attack": "blunt",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 정신 채찍",
+        "sin": "envy",
+        "attack": "blunt",
+        "base": 2,
+        "coins": 4,
+        "power": 3
+      },
+      {
+        "name": "3스킬 집중",
+        "sin": "wrath",
+        "attack": "blunt",
+        "base": 8,
+        "coins": 1,
+        "power": 10
+      }
+    ]
+  },
+  {
+    "id": "idt-0a666802",
+    "sinner": "honglu",
+    "name": "홍원 군주",
+    "rarity": "3성",
+    "released": "2025.08.14",
+    "skills": [
+      {
+        "name": "1스킬 길을 열고 싶군",
+        "sin": "gloom",
+        "attack": "slash",
+        "base": 4,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 오혈절지경성[汚血絶志竟成]",
+        "sin": "gluttony",
+        "attack": "slash",
+        "base": 3,
+        "coins": 4,
+        "power": 3
+      },
+      {
+        "name": "3스킬 흑수들이여 답하라",
+        "sin": "pride",
+        "attack": "slash",
+        "base": 10,
+        "coins": 1,
+        "power": 12
+      }
+    ],
+    "extraSkills": [
+      {
+        "name": "3스킬(추가1) 군주의 길을 열겠다",
+        "sin": "pride",
+        "attack": "slash",
+        "base": 6,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "3스킬(추가2) 혈혈단신, 사생취원[孑孑單身, 捨生取园]",
+        "sin": "pride",
+        "attack": "slash",
+        "base": 6,
+        "coins": 3,
+        "power": 4
+      }
+    ]
+  },
+  {
+    "id": "idt-13a2d5ea",
+    "sinner": "honglu",
+    "name": "거미집 약지 아비",
+    "rarity": "3성",
+    "released": "2026.04.02",
+    "skills": [
+      {
+        "name": "1스킬 해체",
+        "sin": "pride",
+        "attack": "slash",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 재료획득 - 피로 목욕하는 오브제",
+        "sin": "envy",
+        "attack": "slash",
+        "base": 4,
+        "coins": 3,
+        "power": 4
+      },
+      {
+        "name": "3스킬 티비아의 멜로디 - 해체된 것이 해체되지 않은 것을 해체하는 것",
+        "sin": "lust",
+        "attack": "slash",
+        "base": 4,
+        "coins": 4,
+        "power": 3
+      }
+    ],
+    "extraSkills": [
+      {
+        "name": "1스킬(추가1) 우린 피와 살을 사랑한답니다",
+        "sin": "pride",
+        "attack": "slash",
+        "base": 4,
+        "power": 4
+      },
+      {
+        "name": "2스킬(추가1) 설치 미술 제 3호 '간이늑골'",
+        "sin": "envy",
+        "attack": "pierce",
+        "base": 5,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "3스킬(추가1) 폐장 - 설치미술 제 1호 '여러분이 흩뿌린 살과 뼈가 객석이 되어'",
+        "sin": "lust",
+        "attack": "slash",
+        "base": 3,
+        "coins": 5,
+        "power": 4
+      }
+    ]
+  },
+  {
+    "id": "idt-52b727ec",
+    "sinner": "honglu",
+    "name": "S사 추노꾼",
+    "rarity": "3성",
+    "released": "2026.06.11",
+    "skills": [
+      {
+        "name": "1스킬 오랏줄 죄기",
+        "sin": "gluttony",
+        "attack": "slash",
+        "base": 2,
+        "coins": 3,
+        "power": 3
+      },
+      {
+        "name": "2스킬 찢어베기",
+        "sin": "lust",
+        "attack": "slash",
+        "base": 4,
+        "coins": 2,
+        "power": 6
+      },
+      {
+        "name": "3스킬 추쇄집행",
+        "sin": "pride",
+        "attack": "slash",
+        "base": 4,
+        "coins": 4,
+        "power": 3
+      }
+    ]
+  },
+  {
+    "id": "idt-dbf74c10",
+    "sinner": "honglu",
+    "name": "동부 섕크 협회 3과",
+    "rarity": "3성",
+    "released": "2026.08.20",
+    "skills": [
+      {
+        "name": "1스킬 발경",
+        "sin": "gloom",
+        "attack": "pierce",
+        "base": 6,
+        "coins": 1,
+        "power": 7
+      },
+      {
+        "name": "2스킬 초염장",
+        "sin": "wrath",
+        "attack": "pierce",
+        "base": 6,
+        "coins": 2,
+        "power": 5
+      },
+      {
+        "name": "3스킬 마지막 수까지 받아주시겠어요?",
+        "sin": "pride",
+        "attack": "pierce",
+        "base": 5,
+        "coins": 3,
+        "power": 4
+      }
+    ]
+  },
+  {
+    "id": "idt-a380b40a",
+    "sinner": "honglu",
+    "name": "오트쿠튀르::르누아르 3F 방송실",
+    "rarity": "3성",
+    "released": "2026.10.29",
+    "skills": [
+      {
+        "name": "1스킬 귀를 기울여주세요",
+        "sin": "gloom",
+        "attack": "blunt",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 반복 재생 반복",
+        "sin": "envy",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 2,
+        "power": 6
+      },
+      {
+        "name": "3스킬 끔찍한 반복 재생",
+        "sin": "sloth",
+        "attack": "blunt",
+        "base": 5,
+        "coins": 3,
+        "power": 4
+      }
+    ]
+  },
+  {
+    "id": "idt-802427cf",
+    "sinner": "heathcliff",
+    "name": "LCB 수감자",
+    "rarity": "1성",
+    "released": "2023.02.27",
+    "skills": [
+      {
+        "name": "1스킬 배트 치기",
+        "sin": "envy",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 1,
+        "power": 7
+      },
+      {
+        "name": "2스킬 내려박기",
+        "sin": "wrath",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "3스킬 분풀기",
+        "sin": "lust",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 2,
+        "power": 8
+      }
+    ]
+  },
+  {
+    "id": "idt-8bd6dd28",
+    "sinner": "heathcliff",
+    "name": "남부 시 협회 5과",
+    "rarity": "2성",
+    "released": "2023.02.27",
+    "skills": [
+      {
+        "name": "1스킬 극검",
+        "sin": "lust",
+        "attack": "slash",
+        "base": 4,
+        "coins": 1,
+        "power": 6
+      },
+      {
+        "name": "2스킬 비검",
+        "sin": "wrath",
+        "attack": "pierce",
+        "base": 5,
+        "coins": 1,
+        "power": 10
+      },
+      {
+        "name": "3스킬 섬격",
+        "sin": "envy",
+        "attack": "slash",
+        "base": 5,
+        "coins": 2,
+        "power": 6
+      }
+    ]
+  },
+  {
+    "id": "idt-152400f3",
+    "sinner": "heathcliff",
+    "name": "R사 제 4무리 토끼팀",
+    "rarity": "3성",
+    "released": "2023.02.27",
+    "skills": [
+      {
+        "name": "1스킬 풀뜯기",
+        "sin": "wrath",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 3,
+        "power": 2
+      },
+      {
+        "name": "2스킬 집중 사격",
+        "sin": "gluttony",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 4,
+        "power": 2
+      },
+      {
+        "name": "3스킬 신속한 제압",
+        "sin": "envy",
+        "attack": "pierce",
+        "base": 3,
+        "coins": 5,
+        "power": 2
+      }
+    ]
+  },
+  {
+    "id": "idt-e61da3c4",
+    "sinner": "heathcliff",
+    "name": "N사 작은 망치",
+    "rarity": "2성",
+    "released": "2023.03.23",
+    "skills": [
+      {
+        "name": "1스킬 미숙한 못질",
+        "sin": "envy",
+        "attack": "pierce",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 정…화!",
+        "sin": "gloom",
+        "attack": "blunt",
+        "base": 6,
+        "coins": 1,
+        "power": 8
+      },
+      {
+        "name": "3스킬 미약한 단죄",
+        "sin": "lust",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 3,
+        "power": 4
+      }
+    ]
+  },
+  {
+    "id": "idt-85cb564a",
+    "sinner": "heathcliff",
+    "name": "로보토미 E.G.O::여우비",
+    "rarity": "3성",
+    "released": "2023.06.08",
+    "skills": [
+      {
+        "name": "1스킬 우산후리기",
+        "sin": "envy",
+        "attack": "blunt",
+        "base": 6,
+        "coins": 3,
+        "power": -2
+      },
+      {
+        "name": "2스킬 진창다지기",
+        "sin": "gloom",
+        "attack": "blunt",
+        "base": 10,
+        "coins": 4,
+        "power": -3
+      },
+      {
+        "name": "3스킬 퍼져라!",
+        "sin": "sloth",
+        "attack": "pierce",
+        "base": 18,
+        "coins": 3,
+        "power": -7
+      }
+    ]
+  },
+  {
+    "id": "idt-7de7d012",
+    "sinner": "heathcliff",
+    "name": "남부 세븐 협회 4과",
+    "rarity": "2성",
+    "released": "2023.09.07",
+    "skills": [
+      {
+        "name": "1스킬 직감",
+        "sin": "wrath",
+        "attack": "slash",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 뒷수습",
+        "sin": "envy",
+        "attack": "pierce",
+        "base": 6,
+        "coins": 1,
+        "power": 10
+      },
+      {
+        "name": "3스킬 현장 자료 분석",
+        "sin": "gluttony",
+        "attack": "slash",
+        "base": 4,
+        "coins": 4,
+        "power": 2
+      }
+    ]
+  },
+  {
+    "id": "idt-5b6aee4e",
+    "sinner": "heathcliff",
+    "name": "피쿼드호 작살잡이",
+    "rarity": "3성",
+    "released": "2023.12.07",
+    "skills": [
+      {
+        "name": "1스킬 사냥감 추적",
+        "sin": "pride",
+        "attack": "pierce",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 작살박이",
+        "sin": "envy",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 3,
+        "power": 4
+      },
+      {
+        "name": "3스킬 매듭 끊기",
+        "sin": "envy",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 4,
+        "power": 3
+      }
+    ]
+  },
+  {
+    "id": "idt-1b603a8e",
+    "sinner": "heathcliff",
+    "name": "남부 외우피 협회 3과",
+    "rarity": "3성",
+    "released": "2024.03.21",
+    "skills": [
+      {
+        "name": "1스킬 이행 권고",
+        "sin": "envy",
+        "attack": "slash",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 마지막 경고",
+        "sin": "gloom",
+        "attack": "slash",
+        "base": 4,
+        "coins": 2,
+        "power": 6
+      },
+      {
+        "name": "3스킬 집행 선고",
+        "sin": "pride",
+        "attack": "pierce",
+        "base": 5,
+        "coins": 3,
+        "power": 4
+      }
+    ]
+  },
+  {
+    "id": "idt-eb685889",
+    "sinner": "heathcliff",
+    "name": "멀티크랙 사무소 해결사",
+    "rarity": "2성",
+    "released": "2024.08.08",
+    "skills": [
+      {
+        "name": "1스킬 40S-2 가동",
+        "sin": "wrath",
+        "attack": "slash",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 광전 표식",
+        "sin": "envy",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 3,
+        "power": 3
+      },
+      {
+        "name": "3스킬 광전 작살",
+        "sin": "gloom",
+        "attack": "blunt",
+        "base": 5,
+        "coins": 4,
+        "power": 2
+      }
+    ]
+  },
+  {
+    "id": "idt-13d96564",
+    "sinner": "heathcliff",
+    "name": "와일드헌트",
+    "rarity": "3성",
+    "released": "2024.08.22",
+    "skills": [
+      {
+        "name": "1스킬 참수",
+        "sin": "wrath",
+        "attack": "slash",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 추도 행진",
+        "sin": "envy",
+        "attack": "slash",
+        "base": 5,
+        "coins": 3,
+        "power": 3
+      },
+      {
+        "name": "3스킬 레퀴엠",
+        "sin": "gloom",
+        "attack": "blunt",
+        "base": 6,
+        "coins": 2,
+        "power": 6
+      }
+    ],
+    "extraSkills": [
+      {
+        "name": "3스킬(추가1) 비탄하고, 애탄하며, 파탄하라",
+        "sin": "gloom",
+        "attack": "blunt",
+        "base": 31,
+        "coins": 2,
+        "power": -13
+      }
+    ]
+  },
+  {
+    "id": "idt-70ae8de8",
+    "sinner": "heathcliff",
+    "name": "마침표 사무소 해결사",
+    "rarity": "3성",
+    "released": "2025.01.09",
+    "skills": [
+      {
+        "name": "1스킬 응사",
+        "sin": "gloom",
+        "attack": "pierce",
+        "base": 5,
+        "coins": 3,
+        "power": 3
+      },
+      {
+        "name": "2스킬 헤드샷",
+        "sin": "envy",
+        "attack": "pierce",
+        "base": 10,
+        "coins": 1,
+        "power": 12
+      },
+      {
+        "name": "3스킬 한 점만 노린다",
+        "sin": "pride",
+        "attack": "pierce",
+        "base": 12,
+        "coins": 1,
+        "power": 14
+      }
+    ],
+    "extraSkills": [
+      {
+        "name": "3스킬(추가1) 로직 아틀리에제 고속분쇄탄",
+        "sin": "pride",
+        "attack": "pierce",
+        "base": 15,
+        "coins": 1,
+        "power": 18
+      }
+    ]
+  },
+  {
+    "id": "idt-88982801",
+    "sinner": "heathcliff",
+    "name": "흑운회 와카슈",
+    "rarity": "3성",
+    "released": "2025.02.06",
+    "skills": [
+      {
+        "name": "1스킬 구름베기",
+        "sin": "wrath",
+        "attack": "slash",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 폭풍구름",
+        "sin": "pride",
+        "attack": "slash",
+        "base": 4,
+        "coins": 2,
+        "power": 6
+      },
+      {
+        "name": "3스킬 천둥베기",
+        "sin": "lust",
+        "attack": "slash",
+        "base": 5,
+        "coins": 3,
+        "power": 4
+      }
+    ]
+  },
+  {
+    "id": "idt-55827345",
+    "sinner": "heathcliff",
+    "name": "W사 4등급 정리 요원 - CCA",
+    "rarity": "3성",
+    "released": "2025.10.23",
+    "skills": [
+      {
+        "name": "1스킬 혼잡승객 정리",
+        "sin": "gluttony",
+        "attack": "blunt",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 부스트 엘보 커터",
+        "sin": "gloom",
+        "attack": "blunt",
+        "base": 5,
+        "coins": 2,
+        "power": 6
+      },
+      {
+        "name": "3스킬 공간 절단 - CCA 오버드라이브",
+        "sin": "envy",
+        "attack": "blunt",
+        "base": 3,
+        "coins": 4,
+        "power": 2
+      }
+    ]
+  },
+  {
+    "id": "idt-25dae712",
+    "sinner": "heathcliff",
+    "name": "흑수 - 유 필두",
+    "rarity": "3성",
+    "released": "2025.11.20",
+    "skills": [
+      {
+        "name": "1스킬 쪼아먹는다",
+        "sin": "envy",
+        "attack": "slash",
+        "base": 2,
+        "coins": 3,
+        "power": 3
+      },
+      {
+        "name": "2스킬 발톱으로 찢어주지",
+        "sin": "gluttony",
+        "attack": "slash",
+        "base": 4,
+        "coins": 3,
+        "power": 4
+      },
+      {
+        "name": "3스킬 혈염난무[血炎亂舞]",
+        "sin": "wrath",
+        "attack": "slash",
+        "base": 4,
+        "coins": 4,
+        "power": 3
+      }
+    ],
+    "extraSkills": [
+      {
+        "name": "3스킬(추가1) 혈천하계무난도[血天下鷄舞亂刀]",
+        "sin": "wrath",
+        "attack": "slash",
+        "base": 5,
+        "coins": 4,
+        "power": 3
+      }
+    ]
+  },
+  {
+    "id": "idt-abdce4cc",
+    "sinner": "heathcliff",
+    "name": "중지 작은 형님",
+    "rarity": "3성",
+    "released": "2026.04.30",
+    "skills": [
+      {
+        "name": "1스킬 발길질",
+        "sin": "wrath",
+        "attack": "blunt",
+        "base": 2,
+        "coins": 3,
+        "power": 3
+      },
+      {
+        "name": "2스킬 뒤통수 조심!",
+        "sin": "envy",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 3,
+        "power": 4
+      },
+      {
+        "name": "3스킬 내 헤어쿠포오오오온!!!!",
+        "sin": "envy",
+        "attack": "blunt",
+        "base": 10,
+        "coins": 1,
+        "power": 12
+      }
+    ],
+    "extraSkills": [
+      {
+        "name": "3스킬(추가1) 전원, 처형이다!!",
+        "sin": "envy",
+        "attack": "blunt",
+        "base": 16,
+        "coins": 1,
+        "power": 10
+      }
+    ]
+  },
+  {
+    "id": "idt-b25d9f40",
+    "sinner": "heathcliff",
+    "name": "거미집 엄지 제자",
+    "rarity": "3성",
+    "released": "2026.06.25",
+    "skills": [
+      {
+        "name": "1스킬 팔레르모 스파다",
+        "sin": "lust",
+        "attack": "slash",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 콜피 소타니",
+        "sin": "sloth",
+        "attack": "slash",
+        "base": 4,
+        "coins": 3,
+        "power": 4
+      },
+      {
+        "name": "3스킬 카치아토레",
+        "sin": "wrath",
+        "attack": "slash",
+        "base": 5,
+        "coins": 3,
+        "power": 4
+      }
+    ],
+    "extraSkills": [
+      {
+        "name": "3스킬(추가1) 세치오나투라 디 체르보",
+        "sin": "wrath",
+        "attack": "slash",
+        "base": 5,
+        "coins": 4,
+        "power": 3
+      }
+    ]
+  },
+  {
+    "id": "idt-2c339d88",
+    "sinner": "heathcliff",
+    "name": "오트쿠튀르::르루주 바느질의 왕",
+    "rarity": "3성",
+    "released": "2026.10.29",
+    "skills": [
+      {
+        "name": "1스킬 경사가 어떻고 위사가 저쨌니",
+        "sin": "envy",
+        "attack": "pierce",
+        "base": 2,
+        "coins": 3,
+        "power": 3
+      },
+      {
+        "name": "2스킬 땀수! 땀수! 땀수!",
+        "sin": "lust",
+        "attack": "pierce",
+        "base": 3,
+        "coins": 4,
+        "power": 3
+      },
+      {
+        "name": "3스킬 피크스티치 일부러 눈에 띄게 박았냐고?! 그렇게 쳐박아주마!",
+        "sin": "wrath",
+        "attack": "pierce",
+        "base": 5,
+        "coins": 3,
+        "power": 4
+      }
+    ],
+    "extraSkills": [
+      {
+        "name": "3스킬(추가1) 옆선 바깥에 박음선 두 줄 보이면 더블니들. 탈락!",
+        "sin": "lust",
+        "attack": "pierce",
+        "base": 12,
+        "coins": 3,
+        "power": 3
+      }
+    ]
+  },
+  {
+    "id": "idt-d95e6a2b",
+    "sinner": "ishmael",
+    "name": "LCB 수감자",
+    "rarity": "1성",
+    "released": "2023.02.27",
+    "skills": [
+      {
+        "name": "1스킬 강타",
+        "sin": "wrath",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 1,
+        "power": 7
+      },
+      {
+        "name": "2스킬 슬라이딩",
+        "sin": "gluttony",
+        "attack": "blunt",
+        "base": 6,
+        "coins": 1,
+        "power": 9
+      },
+      {
+        "name": "3스킬 방어",
+        "sin": "gloom",
+        "attack": "blunt",
+        "base": 8,
+        "coins": 1,
+        "power": 12
+      }
+    ]
+  },
+  {
+    "id": "idt-41e40771",
+    "sinner": "ishmael",
+    "name": "남부 시 협회 5과",
+    "rarity": "2성",
+    "released": "2023.02.27",
+    "skills": [
+      {
+        "name": "1스킬 비검",
+        "sin": "envy",
+        "attack": "pierce",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 섬격",
+        "sin": "lust",
+        "attack": "slash",
+        "base": 5,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "3스킬 숨고르기",
+        "sin": "wrath",
+        "attack": "slash",
+        "base": 6,
+        "coins": 2,
+        "power": 6
+      }
+    ]
+  },
+  {
+    "id": "idt-3d5a5117",
+    "sinner": "ishmael",
+    "name": "LCCB 대리",
+    "rarity": "2성",
+    "released": "2023.02.27",
+    "skills": [
+      {
+        "name": "1스킬 밀쳐내기",
+        "sin": "gluttony",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 1,
+        "power": 6
+      },
+      {
+        "name": "2스킬 진동탄",
+        "sin": "gloom",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 3,
+        "power": 3
+      },
+      {
+        "name": "3스킬 제압",
+        "sin": "pride",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 4,
+        "power": 2
+      }
+    ]
+  },
+  {
+    "id": "idt-caf730e1",
+    "sinner": "ishmael",
+    "name": "R사 제 4무리 순록팀",
+    "rarity": "3성",
+    "released": "2023.02.27",
+    "skills": [
+      {
+        "name": "1스킬 정신 가격",
+        "sin": "gloom",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 2,
+        "power": 5
+      },
+      {
+        "name": "2스킬 지져내기",
+        "sin": "envy",
+        "attack": "blunt",
+        "base": 6,
+        "coins": 1,
+        "power": 12
+      },
+      {
+        "name": "3스킬 정신 채찍",
+        "sin": "wrath",
+        "attack": "blunt",
+        "base": 2,
+        "coins": 4,
+        "power": 6
+      }
+    ]
+  },
+  {
+    "id": "idt-94fbc946",
+    "sinner": "ishmael",
+    "name": "로보토미 E.G.O::출렁임",
+    "rarity": "2성",
+    "released": "2023.06.15",
+    "skills": [
+      {
+        "name": "1스킬 무거워…!",
+        "sin": "gloom",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 1,
+        "power": 6
+      },
+      {
+        "name": "2스킬 울렁거려…!",
+        "sin": "wrath",
+        "attack": "blunt",
+        "base": 5,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "3스킬 부식성 점액 타격",
+        "sin": "gluttony",
+        "attack": "blunt",
+        "base": 6,
+        "coins": 1,
+        "power": 16
+      }
+    ]
+  },
+  {
+    "id": "idt-60cdfae1",
+    "sinner": "ishmael",
+    "name": "남부 리우 협회 4과",
+    "rarity": "3성",
+    "released": "2023.07.06",
+    "skills": [
+      {
+        "name": "1스킬 단각",
+        "sin": "lust",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 2,
+        "power": 3
+      },
+      {
+        "name": "2스킬 정면 돌파",
+        "sin": "wrath",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 3,
+        "power": 4
+      },
+      {
+        "name": "3스킬 이문정주",
+        "sin": "envy",
+        "attack": "blunt",
+        "base": 3,
+        "coins": 4,
+        "power": 3
+      }
+    ]
+  },
+  {
+    "id": "idt-d934e053",
+    "sinner": "ishmael",
+    "name": "어금니 보트 센터 해결사",
+    "rarity": "3성",
+    "released": "2023.07.27",
+    "skills": [
+      {
+        "name": "1스킬 파쇄 준비",
+        "sin": "pride",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 2,
+        "power": 3
+      },
+      {
+        "name": "2스킬 작렬",
+        "sin": "sloth",
+        "attack": "pierce",
+        "base": 5,
+        "coins": 2,
+        "power": 5
+      },
+      {
+        "name": "3스킬 과격한 판단",
+        "sin": "gloom",
+        "attack": "pierce",
+        "base": 3,
+        "coins": 3,
+        "power": 5
+      }
+    ]
+  },
+  {
+    "id": "idt-76054497",
+    "sinner": "ishmael",
+    "name": "피쿼드호 선장",
+    "rarity": "3성",
+    "released": "2024.02.08",
+    "skills": [
+      {
+        "name": "1스킬 내 주위에 서라!",
+        "sin": "envy",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 끝까지 추적한다!",
+        "sin": "pride",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 3,
+        "power": 4
+      },
+      {
+        "name": "3스킬 집착의 작살",
+        "sin": "wrath",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 4,
+        "power": 3
+      }
+    ]
+  },
+  {
+    "id": "idt-c11c013e",
+    "sinner": "ishmael",
+    "name": "에드가 가문 버틀러",
+    "rarity": "2성",
+    "released": "2024.04.18",
+    "skills": [
+      {
+        "name": "1스킬 빗겨쳐내기",
+        "sin": "sloth",
+        "attack": "blunt",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 정리정돈",
+        "sin": "gluttony",
+        "attack": "slash",
+        "base": 4,
+        "coins": 2,
+        "power": 5
+      },
+      {
+        "name": "3스킬 동체 속박술",
+        "sin": "gloom",
+        "attack": "slash",
+        "base": 4,
+        "coins": 3,
+        "power": 3
+      }
+    ]
+  },
+  {
+    "id": "idt-9f8456e6",
+    "sinner": "ishmael",
+    "name": "서부 츠바이 협회 3과",
+    "rarity": "3성",
+    "released": "2024.10.03",
+    "skills": [
+      {
+        "name": "1스킬 츠바이 기사단 대검술",
+        "sin": "pride",
+        "attack": "blunt",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 못 지나갑니다.",
+        "sin": "envy",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 3,
+        "power": 4
+      },
+      {
+        "name": "3스킬 수호",
+        "sin": "gluttony",
+        "attack": "blunt",
+        "base": 5,
+        "coins": 3,
+        "power": 4
+      }
+    ]
+  },
+  {
+    "id": "idt-21f1b483",
+    "sinner": "ishmael",
+    "name": "흑운회 부조장",
+    "rarity": "3성",
+    "released": "2025.02.06",
+    "skills": [
+      {
+        "name": "1스킬 뒷처리",
+        "sin": "envy",
+        "attack": "slash",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 날카로운 칼날",
+        "sin": "pride",
+        "attack": "slash",
+        "base": 4,
+        "coins": 2,
+        "power": 6
+      },
+      {
+        "name": "3스킬 먹칠",
+        "sin": "lust",
+        "attack": "slash",
+        "base": 5,
+        "coins": 3,
+        "power": 4
+      }
+    ]
+  },
+  {
+    "id": "idt-272df510",
+    "sinner": "ishmael",
+    "name": "가주 후보",
+    "rarity": "3성",
+    "released": "2025.06.05",
+    "skills": [
+      {
+        "name": "1스킬 적격",
+        "sin": "gloom",
+        "attack": "blunt",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 적봉",
+        "sin": "gluttony",
+        "attack": "blunt",
+        "base": 2,
+        "coins": 4,
+        "power": 3
+      },
+      {
+        "name": "3스킬 적춘",
+        "sin": "envy",
+        "attack": "slash",
+        "base": 8,
+        "coins": 1,
+        "power": 14
+      }
+    ],
+    "extraSkills": [
+      {
+        "name": "1스킬(추가1) 적격 - 시[始]",
+        "sin": "gloom",
+        "attack": "blunt",
+        "base": 2,
+        "coins": 2,
+        "power": 2
+      }
+    ]
+  },
+  {
+    "id": "idt-ed7c861a",
+    "sinner": "ishmael",
+    "name": "정사무소 대표",
+    "rarity": "3성",
+    "released": "2025.11.06",
+    "skills": [
+      {
+        "name": "1스킬 츠루기리 [鶴斬り]",
+        "sin": "wrath",
+        "attack": "slash",
+        "base": 4,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 억새 흘리기",
+        "sin": "sloth",
+        "attack": "slash",
+        "base": 4,
+        "coins": 3,
+        "power": 4
+      },
+      {
+        "name": "3스킬 사쿠라센 [桜閃]",
+        "sin": "gloom",
+        "attack": "slash",
+        "base": 5,
+        "coins": 3,
+        "power": 4
+      }
+    ],
+    "extraSkills": [
+      {
+        "name": "3스킬(추가1) 코오쟌 [光斬]",
+        "sin": "envy",
+        "attack": "slash",
+        "base": 4,
+        "coins": 1,
+        "power": 5
+      }
+    ]
+  },
+  {
+    "id": "idt-55dbe772",
+    "sinner": "ishmael",
+    "name": "거미집 중지 제자",
+    "rarity": "3성",
+    "released": "2026.01.22",
+    "skills": [
+      {
+        "name": "1스킬 욜라 패기",
+        "sin": "lust",
+        "attack": "blunt",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 십자난무",
+        "sin": "wrath",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 3,
+        "power": 4
+      },
+      {
+        "name": "3스킬 바이올렛 브레이크 슬램",
+        "sin": "envy",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 4,
+        "power": 3
+      }
+    ]
+  },
+  {
+    "id": "idt-2dbb87b4",
+    "sinner": "ishmael",
+    "name": "LCD 현장추리팀",
+    "rarity": "3성",
+    "released": "2026.06.11",
+    "skills": [
+      {
+        "name": "1스킬 세법",
+        "sin": "wrath",
+        "attack": "slash",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 자법",
+        "sin": "gloom",
+        "attack": "slash",
+        "base": 3,
+        "coins": 3,
+        "power": 4
+      },
+      {
+        "name": "3스킬 청린화",
+        "sin": "pride",
+        "attack": "slash",
+        "base": 5,
+        "coins": 3,
+        "power": 4
+      }
+    ],
+    "extraSkills": [
+      {
+        "name": "2스킬(추가1) 골단",
+        "sin": "pride",
+        "attack": "slash",
+        "base": 5,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "3스킬(추가1) 상전 청린화",
+        "sin": "wrath",
+        "attack": "slash",
+        "base": 5,
+        "coins": 4,
+        "power": 3
+      }
+    ]
+  },
+  {
+    "id": "idt-39947568",
+    "sinner": "ishmael",
+    "name": "오트쿠튀르::르루주 부티크",
+    "rarity": "3성",
+    "released": "2026.09.17",
+    "skills": [
+      {
+        "name": "1스킬 아아 당신한테는 들리지 않나보죠?",
+        "sin": "wrath",
+        "attack": "pierce",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 목소리가 들리지 않았다해서 부재했던것이 아니었음을!",
+        "sin": "envy",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 2,
+        "power": 6
+      },
+      {
+        "name": "3스킬 긁어내고, 뜯어내고, 못 박으라!",
+        "sin": "lust",
+        "attack": "pierce",
+        "base": 5,
+        "coins": 3,
+        "power": 3
+      }
+    ]
+  },
+  {
+    "id": "idt-576bea86",
+    "sinner": "rodion",
+    "name": "LCB 수감자",
+    "rarity": "1성",
+    "released": "2023.02.27",
+    "skills": [
+      {
+        "name": "1스킬 내려찍기",
+        "sin": "gluttony",
+        "attack": "slash",
+        "base": 4,
+        "coins": 1,
+        "power": 7
+      },
+      {
+        "name": "2스킬 연속 베기",
+        "sin": "pride",
+        "attack": "slash",
+        "base": 4,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "3스킬 처단",
+        "sin": "wrath",
+        "attack": "slash",
+        "base": 4,
+        "coins": 4,
+        "power": 2
+      }
+    ]
+  },
+  {
+    "id": "idt-9f9dcad3",
+    "sinner": "rodion",
+    "name": "LCCB 대리",
+    "rarity": "2성",
+    "released": "2023.02.27",
+    "skills": [
+      {
+        "name": "1스킬 타격",
+        "sin": "pride",
+        "attack": "blunt",
+        "base": 5,
+        "coins": 1,
+        "power": 6
+      },
+      {
+        "name": "2스킬 찌르기",
+        "sin": "gluttony",
+        "attack": "blunt",
+        "base": 6,
+        "coins": 2,
+        "power": 1
+      },
+      {
+        "name": "3스킬 제압",
+        "sin": "envy",
+        "attack": "blunt",
+        "base": 7,
+        "coins": 2,
+        "power": 2
+      }
+    ]
+  },
+  {
+    "id": "idt-70406654",
+    "sinner": "rodion",
+    "name": "흑운회 와카슈",
+    "rarity": "3성",
+    "released": "2023.02.27",
+    "skills": [
+      {
+        "name": "1스킬 날카로운 칼날",
+        "sin": "gloom",
+        "attack": "slash",
+        "base": 5,
+        "coins": 1,
+        "power": 6
+      },
+      {
+        "name": "2스킬 흩어지는 검격",
+        "sin": "lust",
+        "attack": "slash",
+        "base": 6,
+        "coins": 2,
+        "power": 3
+      },
+      {
+        "name": "3스킬 쾌청 베기",
+        "sin": "pride",
+        "attack": "slash",
+        "base": 7,
+        "coins": 1,
+        "power": 18
+      }
+    ]
+  },
+  {
+    "id": "idt-9bb7b06d",
+    "sinner": "rodion",
+    "name": "N사 중간 망치",
+    "rarity": "2성",
+    "released": "2023.03.09",
+    "skills": [
+      {
+        "name": "1스킬 충실한 못질",
+        "sin": "pride",
+        "attack": "pierce",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 광적인 정화",
+        "sin": "lust",
+        "attack": "blunt",
+        "base": 6,
+        "coins": 2,
+        "power": 2
+      },
+      {
+        "name": "3스킬 철의 단죄",
+        "sin": "wrath",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 4,
+        "power": 2
+      }
+    ]
+  },
+  {
+    "id": "idt-a8411d41",
+    "sinner": "rodion",
+    "name": "장미스패너 공방 대표",
+    "rarity": "3성",
+    "released": "2023.06.01",
+    "skills": [
+      {
+        "name": "1스킬 시동 걸기",
+        "sin": "pride",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 2,
+        "power": 3
+      },
+      {
+        "name": "2스킬 진동압착",
+        "sin": "gloom",
+        "attack": "pierce",
+        "base": 6,
+        "coins": 2,
+        "power": 3
+      },
+      {
+        "name": "3스킬 한탕 해볼까",
+        "sin": "envy",
+        "attack": "blunt",
+        "base": 5,
+        "coins": 3,
+        "power": 4
+      }
+    ]
+  },
+  {
+    "id": "idt-421ea8a3",
+    "sinner": "rodion",
+    "name": "남부 츠바이 협회 5과",
+    "rarity": "2성",
+    "released": "2023.07.13",
+    "skills": [
+      {
+        "name": "1스킬 견제",
+        "sin": "wrath",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 2,
+        "power": 2
+      },
+      {
+        "name": "2스킬 집중 방어",
+        "sin": "sloth",
+        "attack": "blunt",
+        "base": 6,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "3스킬 위협 대상 제압",
+        "sin": "gloom",
+        "attack": "blunt",
+        "base": 5,
+        "coins": 3,
+        "power": 2
+      }
+    ]
+  },
+  {
+    "id": "idt-9f6f40d2",
+    "sinner": "rodion",
+    "name": "남부 디에치 협회 4과",
+    "rarity": "3성",
+    "released": "2023.09.21",
+    "skills": [
+      {
+        "name": "1스킬 무지를 밝히리",
+        "sin": "gloom",
+        "attack": "blunt",
+        "base": 3,
+        "coins": 3,
+        "power": 2
+      },
+      {
+        "name": "2스킬 지식의 무게",
+        "sin": "envy",
+        "attack": "blunt",
+        "base": 3,
+        "coins": 4,
+        "power": 3
+      },
+      {
+        "name": "3스킬 고통스러운 계몽",
+        "sin": "sloth",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 4,
+        "power": 3
+      }
+    ]
+  },
+  {
+    "id": "idt-6b1c5ab8",
+    "sinner": "rodion",
+    "name": "남부 리우 협회 4과 부장",
+    "rarity": "3성",
+    "released": "2024.03.07",
+    "skills": [
+      {
+        "name": "1스킬 염권격",
+        "sin": "pride",
+        "attack": "blunt",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 염수격-연",
+        "sin": "wrath",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 3,
+        "power": 4
+      },
+      {
+        "name": "3스킬 일점돌파",
+        "sin": "lust",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 4,
+        "power": 3
+      }
+    ]
+  },
+  {
+    "id": "idt-3c8913f2",
+    "sinner": "rodion",
+    "name": "T사 2등급 징수직 직원",
+    "rarity": "2성",
+    "released": "2024.06.27",
+    "skills": [
+      {
+        "name": "1스킬 징수 준비",
+        "sin": "envy",
+        "attack": "blunt",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 T사식 제압 격투",
+        "sin": "wrath",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 2,
+        "power": 5
+      },
+      {
+        "name": "3스킬 징수 집행",
+        "sin": "sloth",
+        "attack": "blunt",
+        "base": 2,
+        "coins": 4,
+        "power": 3
+      }
+    ]
+  },
+  {
+    "id": "idt-69fa6a67",
+    "sinner": "rodion",
+    "name": "북부 제뱌찌 협회 3과",
+    "rarity": "3성",
+    "released": "2024.09.19",
+    "skills": [
+      {
+        "name": "1스킬 딜리버리 캐리어 - 붕괴 나이프",
+        "sin": "lust",
+        "attack": "slash",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 딜리버리 캐리어 - 가젯 사출",
+        "sin": "wrath",
+        "attack": "slash",
+        "base": 4,
+        "coins": 3,
+        "power": 4
+      },
+      {
+        "name": "3스킬 플루! 힘 좀 써줘!",
+        "sin": "gluttony",
+        "attack": "slash",
+        "base": 5,
+        "coins": 3,
+        "power": 4
+      }
+    ]
+  },
+  {
+    "id": "idt-a1473768",
+    "sinner": "rodion",
+    "name": "라만차랜드 공주",
+    "rarity": "3성",
+    "released": "2024.11.14",
+    "skills": [
+      {
+        "name": "1스킬 물러가도록...",
+        "sin": "pride",
+        "attack": "pierce",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 흩뿌리며 갈려나가라",
+        "sin": "envy",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 3,
+        "power": 4
+      },
+      {
+        "name": "3스킬 축제는 끝날거야",
+        "sin": "lust",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 3,
+        "power": 4
+      }
+    ],
+    "extraSkills": [
+      {
+        "name": "3스킬(추가1) 돈키호테류 경혈 오의 피날레",
+        "sin": "lust",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 3,
+        "power": 5
+      }
+    ]
+  },
+  {
+    "id": "idt-78799f3d",
+    "sinner": "rodion",
+    "name": "흑수 - 사",
+    "rarity": "3성",
+    "released": "2025.05.15",
+    "skills": [
+      {
+        "name": "1스킬 사섬",
+        "sin": "envy",
+        "attack": "slash",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 뱀 송곳니",
+        "sin": "gluttony",
+        "attack": "slash",
+        "base": 4,
+        "coins": 3,
+        "power": 4
+      },
+      {
+        "name": "3스킬 절명사난",
+        "sin": "gloom",
+        "attack": "pierce",
+        "base": 5,
+        "coins": 3,
+        "power": 4
+      }
+    ]
+  },
+  {
+    "id": "idt-e5131921",
+    "sinner": "rodion",
+    "name": "로보토미 E.G.O::눈물로 벼려낸 검",
+    "rarity": "3성",
+    "released": "2025.07.17",
+    "skills": [
+      {
+        "name": "1스킬 기사의 보호",
+        "sin": "gloom",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 정의의 힘으로",
+        "sin": "envy",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 3,
+        "power": 4
+      },
+      {
+        "name": "3스킬 아르카나 피어스",
+        "sin": "pride",
+        "attack": "pierce",
+        "base": 5,
+        "coins": 3,
+        "power": 4
+      }
+    ],
+    "extraSkills": [
+      {
+        "name": "1스킬(추가1) 빛바랜 믿음",
+        "sin": "gloom",
+        "attack": "pierce",
+        "base": 10,
+        "coins": 2,
+        "power": -4
+      },
+      {
+        "name": "2스킬(추가1) 눈물로 벼려낸 검으로",
+        "sin": "envy",
+        "attack": "pierce",
+        "base": 16,
+        "coins": 3,
+        "power": -4
+      },
+      {
+        "name": "3스킬(추가1) 아르카나 티어 앤 피어스",
+        "sin": "pride",
+        "attack": "pierce",
+        "base": 20,
+        "coins": 3,
+        "power": -5
+      }
+    ]
+  },
+  {
+    "id": "idt-c8c2f3e9",
+    "sinner": "rodion",
+    "name": "R사 제 4무리 순록팀",
+    "rarity": "3성",
+    "released": "2025.12.18",
+    "skills": [
+      {
+        "name": "1스킬 에너지 강타 - '성탄절에 출동 나오게한 대가야'",
+        "sin": "gloom",
+        "attack": "blunt",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 집중 - '크리스마스색으로 터져버려'",
+        "sin": "envy",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 2,
+        "power": 6
+      },
+      {
+        "name": "3스킬 정신 채찍 - '아하하… 이것봐 우리 모두가 성탄절 폭죽이야'",
+        "sin": "wrath",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 4,
+        "power": 3
+      }
+    ]
+  },
+  {
+    "id": "idt-e2027e28",
+    "sinner": "rodion",
+    "name": "약지 야수파 도슨트",
+    "rarity": "3성",
+    "released": "2026.04.16",
+    "skills": [
+      {
+        "name": "1스킬 강렬한 덧칠",
+        "sin": "gloom",
+        "attack": "blunt",
+        "base": 6,
+        "coins": 1,
+        "power": 7
+      },
+      {
+        "name": "2스킬 원색 표현",
+        "sin": "envy",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 2,
+        "power": 6
+      },
+      {
+        "name": "3스킬 야수파 - 포악한 전개",
+        "sin": "lust",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 4,
+        "power": 3
+      }
+    ],
+    "extraSkills": [
+      {
+        "name": "3스킬(추가1) 네 피부 아래 맥동하는 붉은 색감을 거칠게",
+        "sin": "lust",
+        "attack": "blunt",
+        "base": 5,
+        "coins": 4,
+        "power": 3
+      }
+    ]
+  },
+  {
+    "id": "idt-4e1256b6",
+    "sinner": "rodion",
+    "name": "거미집 엄지 아비",
+    "rarity": "3성",
+    "released": "2026.06.25",
+    "skills": [
+      {
+        "name": "1스킬 콜피 디 탈리오",
+        "sin": "pride",
+        "attack": "slash",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 기꺼이 이 탄환으로 꿰뚫어주지",
+        "sin": "sloth",
+        "attack": "slash",
+        "base": 4,
+        "coins": 3,
+        "power": 4
+      },
+      {
+        "name": "3스킬 세치오나투라 디 엘레판테",
+        "sin": "wrath",
+        "attack": "slash",
+        "base": 4,
+        "coins": 4,
+        "power": 3
+      }
+    ],
+    "extraSkills": [
+      {
+        "name": "1스킬(추가1) 세치오나투라 디 코닐리오",
+        "sin": "lust",
+        "attack": "slash",
+        "base": 4,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬(추가1) 세치오나투라 디 체르보",
+        "sin": "sloth",
+        "attack": "slash",
+        "base": 4,
+        "coins": 3,
+        "power": 4
+      },
+      {
+        "name": "3스킬(추가1) 처분",
+        "sin": "wrath",
+        "attack": "slash",
+        "base": 5,
+        "coins": 5,
+        "power": 3
+      }
+    ]
+  },
+  {
+    "id": "idt-18417c5c",
+    "sinner": "rodion",
+    "name": "오트쿠튀르::수선실",
+    "rarity": "3성",
+    "released": "2026.09.24",
+    "skills": [
+      {
+        "name": "1스킬 르투슈(Retouche)",
+        "sin": "pride",
+        "attack": "slash",
+        "base": 6,
+        "coins": 1,
+        "power": 6
+      },
+      {
+        "name": "2스킬 고정 그리고 패턴 따라 재단",
+        "sin": "envy",
+        "attack": "slash",
+        "base": 4,
+        "coins": 3,
+        "power": 4
+      },
+      {
+        "name": "3스킬 쿠페 당 르 비에",
+        "sin": "sloth",
+        "attack": "slash",
+        "base": 5,
+        "coins": 3,
+        "power": 4
+      }
+    ],
+    "extraSkills": [
+      {
+        "name": "1스킬(추가1) 패턴 따기",
+        "sin": "sloth",
+        "attack": "slash",
+        "base": 6,
+        "coins": 1,
+        "power": 3
+      },
+      {
+        "name": "2스킬(추가1) 오려내기",
+        "sin": "sloth",
+        "attack": "slash",
+        "base": 7,
+        "coins": 2,
+        "power": 4
+      }
+    ]
+  },
+  {
+    "id": "idt-e376eeb7",
+    "sinner": "sinclair",
+    "name": "LCB 수감자",
+    "rarity": "1성",
+    "released": "2023.02.27",
+    "skills": [
+      {
+        "name": "1스킬 내려베기",
+        "sin": "pride",
+        "attack": "slash",
+        "base": 4,
+        "coins": 1,
+        "power": 7
+      },
+      {
+        "name": "2스킬 연속 베기",
+        "sin": "wrath",
+        "attack": "slash",
+        "base": 4,
+        "coins": 3,
+        "power": 2
+      },
+      {
+        "name": "3스킬 헤집어 베기",
+        "sin": "envy",
+        "attack": "slash",
+        "base": 5,
+        "coins": 3,
+        "power": 3
+      }
+    ]
+  },
+  {
+    "id": "idt-c8b8cded",
+    "sinner": "sinclair",
+    "name": "남부 츠바이 협회 6과",
+    "rarity": "2성",
+    "released": "2023.02.27",
+    "skills": [
+      {
+        "name": "1스킬 타격",
+        "sin": "gloom",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 1,
+        "power": 6
+      },
+      {
+        "name": "2스킬 제압",
+        "sin": "wrath",
+        "attack": "blunt",
+        "base": 6,
+        "coins": 2,
+        "power": 2
+      },
+      {
+        "name": "3스킬 강타",
+        "sin": "sloth",
+        "attack": "blunt",
+        "base": 7,
+        "coins": 1,
+        "power": 13
+      }
+    ]
+  },
+  {
+    "id": "idt-3aa527c7",
+    "sinner": "sinclair",
+    "name": "마리아치 보스",
+    "rarity": "2성",
+    "released": "2023.02.27",
+    "skills": [
+      {
+        "name": "1스킬 춤사위",
+        "sin": "sloth",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 2,
+        "power": 2
+      },
+      {
+        "name": "2스킬 격정의 춤",
+        "sin": "envy",
+        "attack": "blunt",
+        "base": 5,
+        "coins": 3,
+        "power": 1
+      },
+      {
+        "name": "3스킬 파냐타 파티",
+        "sin": "gloom",
+        "attack": "blunt",
+        "base": 8,
+        "coins": 1,
+        "power": 11
+      }
+    ]
+  },
+  {
+    "id": "idt-3b610776",
+    "sinner": "sinclair",
+    "name": "검계 살수",
+    "rarity": "3성",
+    "released": "2023.02.27",
+    "skills": [
+      {
+        "name": "1스킬 참관",
+        "sin": "gluttony",
+        "attack": "pierce",
+        "base": 5,
+        "coins": 2,
+        "power": 2
+      },
+      {
+        "name": "2스킬 연참",
+        "sin": "wrath",
+        "attack": "slash",
+        "base": 6,
+        "coins": 3,
+        "power": 2
+      },
+      {
+        "name": "3스킬 골단",
+        "sin": "pride",
+        "attack": "slash",
+        "base": 8,
+        "coins": 1,
+        "power": 18
+      }
+    ]
+  },
+  {
+    "id": "idt-c6b018f8",
+    "sinner": "sinclair",
+    "name": "쥐어들 자",
+    "rarity": "3성",
+    "released": "2023.05.04",
+    "skills": [
+      {
+        "name": "1스킬 내몰린 심판",
+        "sin": "gloom",
+        "attack": "blunt",
+        "base": 8,
+        "coins": 2,
+        "power": -2
+      },
+      {
+        "name": "2스킬 판단을 멈춘 집행",
+        "sin": "lust",
+        "attack": "blunt",
+        "base": 16,
+        "coins": 4,
+        "power": -4
+      },
+      {
+        "name": "3스킬 자멸적 정화",
+        "sin": "wrath",
+        "attack": "blunt",
+        "base": 30,
+        "coins": 3,
+        "power": -12
+      }
+    ]
+  },
+  {
+    "id": "idt-c9ccbe08",
+    "sinner": "sinclair",
+    "name": "로보토미 E.G.O::홍적",
+    "rarity": "2성",
+    "released": "2023.06.29",
+    "skills": [
+      {
+        "name": "1스킬 상처 부각",
+        "sin": "gluttony",
+        "attack": "blunt",
+        "base": 5,
+        "coins": 1,
+        "power": 5
+      },
+      {
+        "name": "2스킬 늘어나는 부적",
+        "sin": "pride",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 3,
+        "power": 3
+      },
+      {
+        "name": "3스킬 파열부",
+        "sin": "lust",
+        "attack": "pierce",
+        "base": 5,
+        "coins": 2,
+        "power": 6
+      }
+    ]
+  },
+  {
+    "id": "idt-2294d131",
+    "sinner": "sinclair",
+    "name": "어금니 보트 센터 해결사",
+    "rarity": "2성",
+    "released": "2023.07.27",
+    "skills": [
+      {
+        "name": "1스킬 맹습",
+        "sin": "gloom",
+        "attack": "blunt",
+        "base": 2,
+        "coins": 4,
+        "power": 1
+      },
+      {
+        "name": "2스킬 침착하게…",
+        "sin": "envy",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 1,
+        "power": 12
+      },
+      {
+        "name": "3스킬 도박수",
+        "sin": "gluttony",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 2,
+        "power": 6
+      }
+    ]
+  },
+  {
+    "id": "idt-91742c9d",
+    "sinner": "sinclair",
+    "name": "남부 섕크 협회 4과 부장",
+    "rarity": "3성",
+    "released": "2023.12.21",
+    "skills": [
+      {
+        "name": "1스킬 르미즈",
+        "sin": "gluttony",
+        "attack": "pierce",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 앙가즈망",
+        "sin": "pride",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 3,
+        "power": 4
+      },
+      {
+        "name": "3스킬 꽁트르 아따끄",
+        "sin": "lust",
+        "attack": "pierce",
+        "base": 5,
+        "coins": 3,
+        "power": 4
+      }
+    ]
+  },
+  {
+    "id": "idt-cc70b2eb",
+    "sinner": "sinclair",
+    "name": "새벽 사무소 해결사",
+    "rarity": "3성",
+    "released": "2024.05.02",
+    "skills": [
+      {
+        "name": "1스킬 맹렬한 돌진",
+        "sin": "gloom",
+        "attack": "slash",
+        "base": 3,
+        "coins": 1,
+        "power": 7
+      },
+      {
+        "name": "2스킬 노을빛 검",
+        "sin": "envy",
+        "attack": "slash",
+        "base": 5,
+        "coins": 3,
+        "power": 3
+      },
+      {
+        "name": "3스킬 낙인",
+        "sin": "wrath",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 2,
+        "power": 7
+      }
+    ],
+    "extraSkills": [
+      {
+        "name": "3스킬(추가1) 타오르는 일격",
+        "sin": "wrath",
+        "attack": "slash",
+        "base": 13,
+        "coins": 1,
+        "power": 15
+      }
+    ]
+  },
+  {
+    "id": "idt-e0d67b8f",
+    "sinner": "sinclair",
+    "name": "서부 츠바이 협회 3과",
+    "rarity": "2성",
+    "released": "2024.10.10",
+    "skills": [
+      {
+        "name": "1스킬 제압합니다.",
+        "sin": "lust",
+        "attack": "slash",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 전투 준비",
+        "sin": "gloom",
+        "attack": "slash",
+        "base": 4,
+        "coins": 2,
+        "power": 5
+      },
+      {
+        "name": "3스킬 울타리",
+        "sin": "sloth",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 3,
+        "power": 3
+      }
+    ]
+  },
+  {
+    "id": "idt-0033fd5f",
+    "sinner": "sinclair",
+    "name": "북부 제뱌찌 협회 3과",
+    "rarity": "3성",
+    "released": "2024.11.28",
+    "skills": [
+      {
+        "name": "1스킬 딜리버리 캐리어 - 붕괴 망치",
+        "sin": "lust",
+        "attack": "blunt",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 딜리버리 캐리어 - 돌파 가젯",
+        "sin": "gluttony",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 3,
+        "power": 4
+      },
+      {
+        "name": "3스킬 플루드니차... 부탁해요!",
+        "sin": "wrath",
+        "attack": "blunt",
+        "base": 5,
+        "coins": 3,
+        "power": 4
+      }
+    ]
+  },
+  {
+    "id": "idt-95b95399",
+    "sinner": "sinclair",
+    "name": "중지 작은 아우",
+    "rarity": "3성",
+    "released": "2025.04.03",
+    "skills": [
+      {
+        "name": "1스킬 네 놈이냐!",
+        "sin": "gluttony",
+        "attack": "blunt",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 배로 먹여주마",
+        "sin": "envy",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 3,
+        "power": 4
+      },
+      {
+        "name": "3스킬 똑똑히 새겨라",
+        "sin": "envy",
+        "attack": "blunt",
+        "base": 5,
+        "coins": 3,
+        "power": 4
+      }
+    ]
+  },
+  {
+    "id": "idt-4370f912",
+    "sinner": "sinclair",
+    "name": "동부 엄지 솔다토 II",
+    "rarity": "3성",
+    "released": "2025.06.19",
+    "skills": [
+      {
+        "name": "1스킬 예에 따라서.",
+        "sin": "lust",
+        "attack": "pierce",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 엄지에 존중을.",
+        "sin": "sloth",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 2,
+        "power": 6
+      },
+      {
+        "name": "3스킬 추력 집중",
+        "sin": "wrath",
+        "attack": "slash",
+        "base": 5,
+        "coins": 3,
+        "power": 4
+      }
+    ]
+  },
+  {
+    "id": "idt-9c79bc6c",
+    "sinner": "sinclair",
+    "name": "흑수 - 유",
+    "rarity": "3성",
+    "released": "2025.08.28",
+    "skills": [
+      {
+        "name": "1스킬 타오르는 피 냄새에…",
+        "sin": "lust",
+        "attack": "slash",
+        "base": 2,
+        "coins": 3,
+        "power": 3
+      },
+      {
+        "name": "2스킬 취해서 날뛰어 보도록 하죠.",
+        "sin": "gluttony",
+        "attack": "slash",
+        "base": 4,
+        "coins": 3,
+        "power": 4
+      },
+      {
+        "name": "3스킬 혈염난무 [血炎亂舞]",
+        "sin": "wrath",
+        "attack": "slash",
+        "base": 4,
+        "coins": 4,
+        "power": 3
+      }
+    ]
+  },
+  {
+    "id": "idt-0850cb73",
+    "sinner": "sinclair",
+    "name": "거미집 소지 제자",
+    "rarity": "3성",
+    "released": "2026.02.05",
+    "skills": [
+      {
+        "name": "1스킬 연격[連擊]",
+        "sin": "gloom",
+        "attack": "slash",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 무명참[無名斬]",
+        "sin": "pride",
+        "attack": "slash",
+        "base": 6,
+        "coins": 2,
+        "power": 5
+      },
+      {
+        "name": "3스킬 낙성일살[落星一殺]",
+        "sin": "wrath",
+        "attack": "slash",
+        "base": 8,
+        "coins": 1,
+        "power": 14
+      }
+    ]
+  },
+  {
+    "id": "idt-adc37548",
+    "sinner": "sinclair",
+    "name": "오트쿠튀르::르루주 붉은 신",
+    "rarity": "3성",
+    "released": "2026.10.15",
+    "skills": [
+      {
+        "name": "1스킬 라 퓔시옹(la pulsion)",
+        "sin": "gluttony",
+        "attack": "pierce",
+        "base": 5,
+        "coins": 1,
+        "power": 6
+      },
+      {
+        "name": "2스킬 라페티(l'appéit)",
+        "sin": "wrath",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 2,
+        "power": 5
+      },
+      {
+        "name": "3스킬 르 바템 루주(le baptême rouge)",
+        "sin": "lust",
+        "attack": "pierce",
+        "base": 5,
+        "coins": 3,
+        "power": 4
+      }
+    ],
+    "extraSkills": [
+      {
+        "name": "1스킬(추가1) 주 부제드(je vous aide)",
+        "sin": "pride",
+        "attack": "pierce",
+        "base": 5,
+        "coins": 1,
+        "power": 6
+      },
+      {
+        "name": "1스킬(추가2) 주 멕스퓔스(je m'expulse)",
+        "sin": "gluttony",
+        "attack": "pierce",
+        "base": 3,
+        "coins": 3,
+        "power": 3
+      },
+      {
+        "name": "2스킬(추가1) 주 마브젝트(je m'abjecte)",
+        "sin": "wrath",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 3,
+        "power": 4
+      },
+      {
+        "name": "2스킬(추가2) 라 드망드(la demande)",
+        "sin": "pride",
+        "attack": "pierce",
+        "base": 5,
+        "coins": 2,
+        "power": 5
+      },
+      {
+        "name": "3스킬(추가1) 르 망카에트르(le manque-à-être)",
+        "sin": "gluttony",
+        "attack": "pierce",
+        "base": 7,
+        "coins": 1,
+        "power": 8
+      },
+      {
+        "name": "3스킬(추가2) 라 보라시테(la voracité)",
+        "sin": "lust",
+        "attack": "pierce",
+        "base": 5,
+        "coins": 4,
+        "power": 3
+      },
+      {
+        "name": "3스킬(추가3) 라 카스트라시옹(la castration)",
+        "sin": "lust",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 5,
+        "power": 3
+      }
+    ]
+  },
+  {
+    "id": "idt-e169400c",
+    "sinner": "sinclair",
+    "name": "쐐기 사무소 해결사",
+    "rarity": "3성",
+    "released": "2026.11.12",
+    "skills": [
+      {
+        "name": "1스킬 격돌",
+        "sin": "gluttony",
+        "attack": "pierce",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 여세를 몰아",
+        "sin": "sloth",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 3,
+        "power": 4
+      },
+      {
+        "name": "3스킬 창 휩쓸기",
+        "sin": "pride",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 4,
+        "power": 3
+      }
+    ],
+    "extraSkills": [
+      {
+        "name": "3스킬(추가1) 빠르고 확실하게 꿰뚫어주마",
+        "sin": "pride",
+        "attack": "pierce",
+        "base": 5,
+        "coins": 3,
+        "power": 5
+      }
+    ]
+  },
+  {
+    "id": "idt-f1e88468",
+    "sinner": "outis",
+    "name": "LCB 수감자",
+    "rarity": "1성",
+    "released": "2023.02.27",
+    "skills": [
+      {
+        "name": "1스킬 칼날 빼기",
+        "sin": "sloth",
+        "attack": "pierce",
+        "base": 3,
+        "coins": 3,
+        "power": 2
+      },
+      {
+        "name": "2스킬 배후 베기",
+        "sin": "pride",
+        "attack": "slash",
+        "base": 5,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "3스킬 뚫어내기",
+        "sin": "gloom",
+        "attack": "pierce",
+        "base": 7,
+        "coins": 1,
+        "power": 14
+      }
+    ]
+  },
+  {
+    "id": "idt-ab00963d",
+    "sinner": "outis",
+    "name": "검계 살수",
+    "rarity": "2성",
+    "released": "2023.02.27",
+    "skills": [
+      {
+        "name": "1스킬 발검",
+        "sin": "wrath",
+        "attack": "slash",
+        "base": 4,
+        "coins": 1,
+        "power": 6
+      },
+      {
+        "name": "2스킬 자법",
+        "sin": "lust",
+        "attack": "pierce",
+        "base": 5,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "3스킬 요격세",
+        "sin": "pride",
+        "attack": "slash",
+        "base": 6,
+        "coins": 2,
+        "power": 4
+      }
+    ]
+  },
+  {
+    "id": "idt-8f3d5f00",
+    "sinner": "outis",
+    "name": "G사 부장",
+    "rarity": "2성",
+    "released": "2023.02.27",
+    "skills": [
+      {
+        "name": "1스킬 지휘",
+        "sin": "sloth",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 1,
+        "power": 6
+      },
+      {
+        "name": "2스킬 공격 명령",
+        "sin": "gluttony",
+        "attack": "blunt",
+        "base": 6,
+        "coins": 1,
+        "power": 10
+      },
+      {
+        "name": "3스킬 기합",
+        "sin": "gloom",
+        "attack": "blunt",
+        "base": 6,
+        "coins": 1,
+        "power": 16
+      }
+    ]
+  },
+  {
+    "id": "idt-7b5afadc",
+    "sinner": "outis",
+    "name": "남부 세븐 협회 6과 부장",
+    "rarity": "3성",
+    "released": "2023.04.06",
+    "skills": [
+      {
+        "name": "1스킬 예측 분석",
+        "sin": "gluttony",
+        "attack": "blunt",
+        "base": 6,
+        "coins": 1,
+        "power": 4
+      },
+      {
+        "name": "2스킬 현장 지휘",
+        "sin": "sloth",
+        "attack": "slash",
+        "base": 5,
+        "coins": 2,
+        "power": 5
+      },
+      {
+        "name": "3스킬 빈틈 간파",
+        "sin": "lust",
+        "attack": "blunt",
+        "base": 6,
+        "coins": 3,
+        "power": 2
+      }
+    ]
+  },
+  {
+    "id": "idt-bc34dd90",
+    "sinner": "outis",
+    "name": "어금니 사무소 해결사",
+    "rarity": "3성",
+    "released": "2023.10.04",
+    "skills": [
+      {
+        "name": "1스킬 잠깐!",
+        "sin": "wrath",
+        "attack": "slash",
+        "base": 4,
+        "coins": 1,
+        "power": 7
+      },
+      {
+        "name": "2스킬 가르기",
+        "sin": "lust",
+        "attack": "blunt",
+        "base": 3,
+        "coins": 3,
+        "power": 5
+      },
+      {
+        "name": "3스킬 과감한 판단",
+        "sin": "sloth",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 4,
+        "power": 3
+      }
+    ]
+  },
+  {
+    "id": "idt-621af5dc",
+    "sinner": "outis",
+    "name": "남부 섕크 협회 4과",
+    "rarity": "2성",
+    "released": "2023.12.21",
+    "skills": [
+      {
+        "name": "1스킬 마르쉬",
+        "sin": "pride",
+        "attack": "pierce",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 퍼니시옹",
+        "sin": "gloom",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 2,
+        "power": 5
+      },
+      {
+        "name": "3스킬 발레스트라 팡트",
+        "sin": "lust",
+        "attack": "pierce",
+        "base": 8,
+        "coins": 1,
+        "power": 14
+      }
+    ]
+  },
+  {
+    "id": "idt-efbfb20f",
+    "sinner": "outis",
+    "name": "로보토미 E.G.O::마탄",
+    "rarity": "3성",
+    "released": "2024.01.11",
+    "skills": [
+      {
+        "name": "1스킬 착화",
+        "sin": "wrath",
+        "attack": "blunt",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 마탄 기폭",
+        "sin": "pride",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 2,
+        "power": 6
+      },
+      {
+        "name": "3스킬 마탄 사격",
+        "sin": "pride",
+        "attack": "pierce",
+        "base": 15,
+        "coins": 1,
+        "power": 4
+      }
+    ]
+  },
+  {
+    "id": "idt-7b554c00",
+    "sinner": "outis",
+    "name": "워더링하이츠 치프 버틀러",
+    "rarity": "3성",
+    "released": "2024.03.28",
+    "skills": [
+      {
+        "name": "1스킬 노크",
+        "sin": "pride",
+        "attack": "blunt",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 먼지 털이",
+        "sin": "gloom",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 3,
+        "power": 4
+      },
+      {
+        "name": "3스킬 마님의 뜻대로",
+        "sin": "lust",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 4,
+        "power": 3
+      }
+    ]
+  },
+  {
+    "id": "idt-64bd1fd1",
+    "sinner": "outis",
+    "name": "약지 점묘파 스튜던트",
+    "rarity": "2성",
+    "released": "2024.05.16",
+    "skills": [
+      {
+        "name": "1스킬 점찍기",
+        "sin": "lust",
+        "attack": "pierce",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 혈묘화",
+        "sin": "wrath",
+        "attack": "pierce",
+        "base": 5,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "3스킬 작품 점검",
+        "sin": "gluttony",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 2,
+        "power": 6
+      }
+    ]
+  },
+  {
+    "id": "idt-2ec6eaa1",
+    "sinner": "outis",
+    "name": "W사 3등급 정리 요원 팀장",
+    "rarity": "3성",
+    "released": "2024.07.25",
+    "skills": [
+      {
+        "name": "1스킬 파동",
+        "sin": "pride",
+        "attack": "blunt",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 충전 도약",
+        "sin": "envy",
+        "attack": "blunt",
+        "base": 5,
+        "coins": 2,
+        "power": 6
+      },
+      {
+        "name": "3스킬 차원 절단",
+        "sin": "gloom",
+        "attack": "slash",
+        "base": 4,
+        "coins": 4,
+        "power": 3
+      }
+    ]
+  },
+  {
+    "id": "idt-1be44c6e",
+    "sinner": "outis",
+    "name": "라만차랜드 이발사",
+    "rarity": "3성",
+    "released": "2024.10.17",
+    "skills": [
+      {
+        "name": "1스킬 재봉",
+        "sin": "gluttony",
+        "attack": "slash",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 컷 오프",
+        "sin": "lust",
+        "attack": "slash",
+        "base": 4,
+        "coins": 3,
+        "power": 4
+      },
+      {
+        "name": "3스킬 새 드레스를 맞춰주지!",
+        "sin": "wrath",
+        "attack": "slash",
+        "base": 3,
+        "coins": 4,
+        "power": 3
+      }
+    ]
+  },
+  {
+    "id": "idt-0ad66b7d",
+    "sinner": "outis",
+    "name": "흑수 - 묘",
+    "rarity": "3성",
+    "released": "2025.03.20",
+    "skills": [
+      {
+        "name": "1스킬 순보",
+        "sin": "sloth",
+        "attack": "slash",
+        "base": 4,
+        "coins": 2,
+        "power": 3
+      },
+      {
+        "name": "2스킬 척살",
+        "sin": "gluttony",
+        "attack": "slash",
+        "base": 4,
+        "coins": 2,
+        "power": 6
+      },
+      {
+        "name": "3스킬 각주살검",
+        "sin": "gloom",
+        "attack": "slash",
+        "base": 5,
+        "coins": 3,
+        "power": 4
+      }
+    ]
+  },
+  {
+    "id": "idt-4fc55f89",
+    "sinner": "outis",
+    "name": "T사 3등급 강력징수직 직원",
+    "rarity": "3성",
+    "released": "2025.07.31",
+    "skills": [
+      {
+        "name": "1스킬 징수 준비",
+        "sin": "pride",
+        "attack": "blunt",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 T사식 공진 모듈",
+        "sin": "sloth",
+        "attack": "blunt",
+        "base": 3,
+        "coins": 3,
+        "power": 5
+      },
+      {
+        "name": "3스킬 T3형 징수 철퇴 최대 전개",
+        "sin": "lust",
+        "attack": "blunt",
+        "base": 5,
+        "coins": 3,
+        "power": 4
+      }
+    ]
+  },
+  {
+    "id": "idt-4772eeae",
+    "sinner": "outis",
+    "name": "LCA 우제트 선봉 3팀 팀장",
+    "rarity": "3성",
+    "released": "2025.12.31",
+    "skills": [
+      {
+        "name": "1스킬 코페쉬 검술",
+        "sin": "pride",
+        "attack": "slash",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 신기루 절삭",
+        "sin": "sloth",
+        "attack": "slash",
+        "base": 4,
+        "coins": 3,
+        "power": 4
+      },
+      {
+        "name": "3스킬 선봉에서 끝낸다",
+        "sin": "gloom",
+        "attack": "pierce",
+        "base": 6,
+        "coins": 3,
+        "power": 4
+      }
+    ]
+  },
+  {
+    "id": "idt-f012b90d",
+    "sinner": "outis",
+    "name": "거미집 중지 아비",
+    "rarity": "3성",
+    "released": "2026.05.28",
+    "skills": [
+      {
+        "name": "1스킬 짓밟기",
+        "sin": "lust",
+        "attack": "blunt",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 고작 이거에 부서지지 말라고!",
+        "sin": "envy",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 3,
+        "power": 4
+      },
+      {
+        "name": "3스킬 원한 스탬핑",
+        "sin": "envy",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 4,
+        "power": 3
+      }
+    ],
+    "extraSkills": [
+      {
+        "name": "1스킬(추가1) 배떼지를 갈라주지",
+        "sin": "envy",
+        "attack": "blunt",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬(추가1) 칼빵 [레바테인]",
+        "sin": "envy",
+        "attack": "blunt",
+        "base": 3,
+        "coins": 5,
+        "power": 3
+      },
+      {
+        "name": "3스킬(추가1) 즉결처형 [레바테인]",
+        "sin": "envy",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 5,
+        "power": 3
+      },
+      {
+        "name": "3스킬(추가2) 포장을 뜯어볼까",
+        "sin": "envy",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 4,
+        "power": 3
+      },
+      {
+        "name": "3스킬(추가3) 가족을 위해 희생하는 딸램의 마음, 잊지 않고 갚아주지",
+        "sin": "envy",
+        "attack": "blunt",
+        "base": 16,
+        "coins": 1,
+        "power": 2
+      }
+    ]
+  },
+  {
+    "id": "idt-6df06ee9",
+    "sinner": "outis",
+    "name": "쐐기 사무소 대표",
+    "rarity": "3성",
+    "released": "2026.11.12",
+    "skills": [
+      {
+        "name": "1스킬 쾌속 찌르기",
+        "sin": "lust",
+        "attack": "pierce",
+        "base": 2,
+        "coins": 3,
+        "power": 3
+      },
+      {
+        "name": "2스킬 섬광의 창",
+        "sin": "sloth",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 2,
+        "power": 6
+      },
+      {
+        "name": "3스킬 꿰뚫기",
+        "sin": "pride",
+        "attack": "pierce",
+        "base": 10,
+        "coins": 1,
+        "power": 12
+      }
+    ],
+    "extraSkills": [
+      {
+        "name": "3스킬(추가1) 쐐기 대형 전개",
+        "sin": "pride",
+        "attack": "pierce",
+        "base": 5,
+        "coins": 3,
+        "power": 3
+      },
+      {
+        "name": "3스킬(추가2) …전원 격돌 준비.",
+        "sin": "pride",
+        "attack": "pierce",
+        "base": 8,
+        "coins": 3,
+        "power": 4
+      },
+      {
+        "name": "3스킬(추가3) 새벽 뒤 꿰뚫어 오는 쐐기",
+        "sin": "pride",
+        "attack": "pierce",
+        "base": 8,
+        "coins": 3,
+        "power": 4
+      }
+    ]
+  },
+  {
+    "id": "idt-39826c3e",
+    "sinner": "gregor",
+    "name": "LCB 수감자",
+    "rarity": "1성",
+    "released": "2023.02.27",
+    "skills": [
+      {
+        "name": "1스킬 베기",
+        "sin": "gloom",
+        "attack": "slash",
+        "base": 4,
+        "coins": 1,
+        "power": 7
+      },
+      {
+        "name": "2스킬 후비기",
+        "sin": "gluttony",
+        "attack": "pierce",
+        "base": 5,
+        "coins": 1,
+        "power": 10
+      },
+      {
+        "name": "3스킬 썰어내기",
+        "sin": "sloth",
+        "attack": "pierce",
+        "base": 6,
+        "coins": 2,
+        "power": 4
+      }
+    ]
+  },
+  {
+    "id": "idt-ea7235cd",
+    "sinner": "gregor",
+    "name": "남부 리우 협회 6과",
+    "rarity": "2성",
+    "released": "2023.02.27",
+    "skills": [
+      {
+        "name": "1스킬 일점 찌르기",
+        "sin": "wrath",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 2,
+        "power": 2
+      },
+      {
+        "name": "2스킬 몰아치기",
+        "sin": "lust",
+        "attack": "blunt",
+        "base": 5,
+        "coins": 3,
+        "power": 2
+      },
+      {
+        "name": "3스킬 연무 장타",
+        "sin": "sloth",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 4,
+        "power": 2
+      }
+    ]
+  },
+  {
+    "id": "idt-837258e7",
+    "sinner": "gregor",
+    "name": "G사 일등대리",
+    "rarity": "3성",
+    "released": "2023.02.27",
+    "skills": [
+      {
+        "name": "1스킬 베어내기",
+        "sin": "gluttony",
+        "attack": "slash",
+        "base": 4,
+        "coins": 2,
+        "power": 3
+      },
+      {
+        "name": "2스킬 사지절단",
+        "sin": "sloth",
+        "attack": "slash",
+        "base": 6,
+        "coins": 1,
+        "power": 10
+      },
+      {
+        "name": "3스킬 내장 파기",
+        "sin": "lust",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 4,
+        "power": 2
+      }
+    ]
+  },
+  {
+    "id": "idt-028fc544",
+    "sinner": "gregor",
+    "name": "료.고.파. 조수",
+    "rarity": "2성",
+    "released": "2023.04.20",
+    "skills": [
+      {
+        "name": "1스킬 신선도 유지",
+        "sin": "lust",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 2,
+        "power": 2
+      },
+      {
+        "name": "2스킬 싱싱한 재료인가?",
+        "sin": "gluttony",
+        "attack": "slash",
+        "base": 6,
+        "coins": 1,
+        "power": 8
+      },
+      {
+        "name": "3스킬 재료 해체",
+        "sin": "envy",
+        "attack": "slash",
+        "base": 5,
+        "coins": 4,
+        "power": 1
+      }
+    ]
+  },
+  {
+    "id": "idt-2465c9e1",
+    "sinner": "gregor",
+    "name": "장미스패너 공방 해결사",
+    "rarity": "2성",
+    "released": "2023.06.08",
+    "skills": [
+      {
+        "name": "1스킬 시동 걸기",
+        "sin": "gluttony",
+        "attack": "slash",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 사슬 윤활",
+        "sin": "envy",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 1,
+        "power": 12
+      },
+      {
+        "name": "3스킬 갈아버리자고",
+        "sin": "gloom",
+        "attack": "slash",
+        "base": 4,
+        "coins": 3,
+        "power": 3
+      }
+    ]
+  },
+  {
+    "id": "idt-f182032e",
+    "sinner": "gregor",
+    "name": "남부 츠바이 협회 4과",
+    "rarity": "3성",
+    "released": "2023.08.10",
+    "skills": [
+      {
+        "name": "1스킬 맞서기",
+        "sin": "sloth",
+        "attack": "slash",
+        "base": 4,
+        "coins": 2,
+        "power": 3
+      },
+      {
+        "name": "2스킬 유연한 제압",
+        "sin": "gluttony",
+        "attack": "slash",
+        "base": 3,
+        "coins": 4,
+        "power": 3
+      },
+      {
+        "name": "3스킬 수호자",
+        "sin": "gloom",
+        "attack": "slash",
+        "base": 5,
+        "coins": 3,
+        "power": 3
+      }
+    ]
+  },
+  {
+    "id": "idt-2c2ae2dc",
+    "sinner": "gregor",
+    "name": "쌍갈고리 해적단 부선장",
+    "rarity": "3성",
+    "released": "2023.11.16",
+    "skills": [
+      {
+        "name": "1스킬 협상 시작",
+        "sin": "sloth",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 2,
+        "power": 3
+      },
+      {
+        "name": "2스킬 일방적 비즈니스",
+        "sin": "pride",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 2,
+        "power": 6
+      },
+      {
+        "name": "3스킬 예정된 결렬",
+        "sin": "gloom",
+        "attack": "pierce",
+        "base": 5,
+        "coins": 2,
+        "power": 6
+      }
+    ]
+  },
+  {
+    "id": "idt-bcc6552e",
+    "sinner": "gregor",
+    "name": "흑운회 부조장",
+    "rarity": "2성",
+    "released": "2024.02.22",
+    "skills": [
+      {
+        "name": "1스킬 구름베기",
+        "sin": "sloth",
+        "attack": "slash",
+        "base": 5,
+        "coins": 1,
+        "power": 5
+      },
+      {
+        "name": "2스킬 먹구름",
+        "sin": "lust",
+        "attack": "blunt",
+        "base": 5,
+        "coins": 2,
+        "power": 5
+      },
+      {
+        "name": "3스킬 먹구름 깨어가르기",
+        "sin": "gloom",
+        "attack": "slash",
+        "base": 4,
+        "coins": 3,
+        "power": 3
+      }
+    ]
+  },
+  {
+    "id": "idt-3682b3ba",
+    "sinner": "gregor",
+    "name": "에드가 가문 승계자",
+    "rarity": "3성",
+    "released": "2024.04.04",
+    "skills": [
+      {
+        "name": "1스킬 세이버 슬래시",
+        "sin": "envy",
+        "attack": "slash",
+        "base": 5,
+        "coins": 1,
+        "power": 6
+      },
+      {
+        "name": "2스킬 르미즈",
+        "sin": "gloom",
+        "attack": "slash",
+        "base": 4,
+        "coins": 2,
+        "power": 6
+      },
+      {
+        "name": "3스킬 악몽 사냥",
+        "sin": "lust",
+        "attack": "slash",
+        "base": 4,
+        "coins": 4,
+        "power": 3
+      }
+    ]
+  },
+  {
+    "id": "idt-83acffb4",
+    "sinner": "gregor",
+    "name": "라만차랜드 신부",
+    "rarity": "3성",
+    "released": "2024.10.31",
+    "skills": [
+      {
+        "name": "1스킬 가족을 위한 헌신",
+        "sin": "gluttony",
+        "attack": "blunt",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 죄어드는 죄악감",
+        "sin": "pride",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 2,
+        "power": 6
+      },
+      {
+        "name": "3스킬 씻을 수 없는 죄",
+        "sin": "lust",
+        "attack": "blunt",
+        "base": 5,
+        "coins": 3,
+        "power": 4
+      }
+    ]
+  },
+  {
+    "id": "idt-c3c32055",
+    "sinner": "gregor",
+    "name": "불주먹 사무소 생존자",
+    "rarity": "3성",
+    "released": "2025.03.06",
+    "skills": [
+      {
+        "name": "1스킬 화염방사",
+        "sin": "lust",
+        "attack": "blunt",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 더러운 피 한방울조차 남지 않게 전부 태워버리겠어",
+        "sin": "wrath",
+        "attack": "blunt",
+        "base": 4,
+        "coins": 2,
+        "power": 6
+      },
+      {
+        "name": "3스킬 불주먹",
+        "sin": "wrath",
+        "attack": "blunt",
+        "base": 5,
+        "coins": 3,
+        "power": 4
+      }
+    ]
+  },
+  {
+    "id": "idt-e9458fea",
+    "sinner": "gregor",
+    "name": "흑수 - 사",
+    "rarity": "3성",
+    "released": "2025.05.15",
+    "skills": [
+      {
+        "name": "1스킬 뱀 송곳니",
+        "sin": "pride",
+        "attack": "slash",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 시야 밖에서 도려낸다",
+        "sin": "gluttony",
+        "attack": "slash",
+        "base": 4,
+        "coins": 3,
+        "power": 4
+      },
+      {
+        "name": "3스킬 절사완철",
+        "sin": "envy",
+        "attack": "pierce",
+        "base": 8,
+        "coins": 1,
+        "power": 14
+      }
+    ]
+  },
+  {
+    "id": "idt-5688237b",
+    "sinner": "gregor",
+    "name": "밤의 송곳 카피타노",
+    "rarity": "3성",
+    "released": "2025.11.06",
+    "skills": [
+      {
+        "name": "1스킬 틈새 찌르기",
+        "sin": "sloth",
+        "attack": "pierce",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 스틸레토 도피오",
+        "sin": "lust",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 3,
+        "power": 4
+      },
+      {
+        "name": "3스킬 엑시큐션",
+        "sin": "pride",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 4,
+        "power": 3
+      }
+    ],
+    "extraSkills": [
+      {
+        "name": "1스킬(추가1) 메르체",
+        "sin": "sloth",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 1,
+        "power": 6
+      },
+      {
+        "name": "3스킬(추가1) 밤의 송곳",
+        "sin": "pride",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 4,
+        "power": 3
+      }
+    ]
+  },
+  {
+    "id": "idt-107f624d",
+    "sinner": "gregor",
+    "name": "로보토미 E.G.O::램프",
+    "rarity": "3성",
+    "released": "2026.02.05",
+    "skills": [
+      {
+        "name": "1스킬 영거리 주시",
+        "sin": "wrath",
+        "attack": "pierce",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 보이지 않는 것으로 보이는 것을 부수고",
+        "sin": "gloom",
+        "attack": "pierce",
+        "base": 3,
+        "coins": 4,
+        "power": 3
+      },
+      {
+        "name": "3스킬 등불에 현혹된 것에는 구원을",
+        "sin": "pride",
+        "attack": "pierce",
+        "base": 5,
+        "coins": 3,
+        "power": 4
+      }
+    ]
+  },
+  {
+    "id": "idt-211d5fbe",
+    "sinner": "gregor",
+    "name": "LCE E.G.O::AEDD",
+    "rarity": "3성",
+    "released": "2026.03.19",
+    "skills": [
+      {
+        "name": "1스킬 전기 방류",
+        "sin": "gluttony",
+        "attack": "slash",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 직류 인버팅",
+        "sin": "gloom",
+        "attack": "slash",
+        "base": 4,
+        "coins": 3,
+        "power": 4
+      },
+      {
+        "name": "3스킬 고압 전류 방전",
+        "sin": "envy",
+        "attack": "slash",
+        "base": 5,
+        "coins": 3,
+        "power": 4
+      }
+    ],
+    "extraSkills": [
+      {
+        "name": "3스킬(추가1) 출력 최대 - 초고압 전류 방전",
+        "sin": "envy",
+        "attack": "slash",
+        "base": 5,
+        "coins": 3,
+        "power": 5
+      }
+    ]
+  },
+  {
+    "id": "idt-38b6feed",
+    "sinner": "gregor",
+    "name": "새벽 사무소 대표",
+    "rarity": "3성",
+    "released": "2026.07.09",
+    "skills": [
+      {
+        "name": "1스킬 여명의 섬광",
+        "sin": "sloth",
+        "attack": "slash",
+        "base": 3,
+        "coins": 2,
+        "power": 4
+      },
+      {
+        "name": "2스킬 노을빛 검",
+        "sin": "pride",
+        "attack": "slash",
+        "base": 4,
+        "coins": 3,
+        "power": 4
+      },
+      {
+        "name": "3스킬 새벽을 가르는 검",
+        "sin": "wrath",
+        "attack": "slash",
+        "base": 4,
+        "coins": 4,
+        "power": 3
+      }
+    ],
+    "extraSkills": [
+      {
+        "name": "3스킬(추가1) 새벽녘",
+        "sin": "wrath",
+        "attack": "slash",
+        "base": 5,
+        "coins": 4,
+        "power": 3
+      }
+    ]
+  },
+  {
+    "id": "idt-b0b1d75a",
+    "sinner": "gregor",
+    "name": "오트쿠튀르::르루주 B2F 타래둥지",
+    "rarity": "3성",
+    "released": "2026.11.26",
+    "skills": [
+      {
+        "name": "1스킬 맥동하는 실",
+        "sin": "gluttony",
+        "attack": "pierce",
+        "base": 2,
+        "coins": 3,
+        "power": 3
+      },
+      {
+        "name": "2스킬 원망과 욕망을 한 가닥에",
+        "sin": "lust",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 2,
+        "power": 6
+      },
+      {
+        "name": "3스킬 찬란하게 엉킨 실",
+        "sin": "lust",
+        "attack": "pierce",
+        "base": 5,
+        "coins": 3,
+        "power": 4
+      }
+    ],
+    "extraSkills": [
+      {
+        "name": "1스킬(추가1) 매듭 짓기",
+        "sin": "envy",
+        "attack": "pierce",
+        "base": 4,
+        "coins": 1,
+        "power": 4
+      },
+      {
+        "name": "2스킬(추가1) 자아내기",
+        "sin": "pride",
+        "attack": "pierce",
+        "base": 6,
+        "coins": 2,
+        "power": 2
+      }
     ]
   }
 ]

@@ -52,6 +52,7 @@ npm run import:namu -- --apply   # data/gifts.json, events.json, themepacks.json
 - 공용 이벤트: 「선택지」 문서의 "거울 던전 N" 문단 → `common: true`
 - 테마팩 전용: 「선택지/테마팩」 문서 + n.5장 스토리 던전 문서(헬스치킨, 육참골단 등)
 - 기프트: 「E.G.O 기프트」 하위 문서 3개
+- 인격: 수감자별 인게임 정보 문서 12개 (`import/namu/인격-<수감자>`). 판정에는 기본 스킬 1~3만 사용하고 추가 스킬은 `extraSkills`에 보관
 - `--apply` 는 기존 데이터를 **덮어씁니다**. 가져온 뒤 편집기로 고친 내용이 있다면 다시 실행하지 마세요.
 - 출처: 나무위키 (CC BY-NC-SA 2.0 KR) — 사이트 하단에 출처 표시
 
@@ -117,8 +118,9 @@ npm run import:namu -- --apply   # data/gifts.json, events.json, themepacks.json
 **identities.json** — 인격 (편집기 "인격" 탭에서 관리)
 ```jsonc
 {
-  "id": "고유ID", "name": "LCB 수감자", "sinner": "outis", "image": "...",
-  "skills": [{ "name": "1스킬", "sin": "gloom", "attack": "pierce", "base": 4, "coins": 2, "power": 2 }]
+  "id": "고유ID", "name": "LCB 수감자", "sinner": "outis", "rarity": "1성", "released": "2023.02.27", "image": "...",
+  "skills": [{ "name": "1스킬", "sin": "gloom", "attack": "pierce", "base": 4, "coins": 2, "power": 2 }],  // 기본 스킬 1~3 (판정 계산에 사용)
+  "extraSkills": [ /* 추가 스킬 (판정 계산에 사용하지 않음, 확장용) */ ]
 }
 ```
 

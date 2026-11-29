@@ -1,14 +1,15 @@
 // 나무위키 원문 → data/*.json 일회성 가져오기
 //
 //   node scripts/import-namu.mjs           # import/out/ 에 결과와 보고서(report.md)만 생성
-//   node scripts/import-namu.mjs --apply   # 결과를 data/ 에 반영 (conditions.json, identities.json은 유지)
+//   node scripts/import-namu.mjs --apply   # 결과를 data/ 에 반영 (conditions.json은 유지)
 //
 // 원문 파일은 import/namu/ 에 나무위키 RAW 텍스트로 저장되어 있어야 한다.
-import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, readdirSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { splitSections } from './namu/namumark.mjs';
 import { parseGiftDoc } from './namu/gifts.mjs';
 import { parseEventSection } from './namu/events.mjs';
+import { parseIdentityDoc } from './namu/identities.mjs';
 import { validate } from '../js/validate.js';
 
 const SRC = 'import/namu';
@@ -38,7 +39,9 @@ const OVERRIDES = {
 
 const hash = (s) => createHash('sha1').update(s).digest('hex').slice(0, 8);
 const read = (f) => readFileSync(`${SRC}/${f}`, 'utf8');
-const report = { events: [], gifts: [], misc: [] };
+const report = { events: [], gifts: [], identities: [], misc: [] };
+const conditions = JSON.parse(readFileSync('data/conditions.json', 'utf8'));
+const keysOf = (kind) => Object.fromEntries(conditions.items.filter((c) => c.kind === kind).map((c) => [c.name, c.key]));
 
 /* ---------------- 기프트 ---------------- */
 
@@ -137,10 +140,31 @@ for (const s of splitSections(read('테마팩_전용_선택지'))) {
   addEvent(s, { key: `${packName}/${s.title}`, source: `나무위키 · 테마팩 전용 선택지`, packName, group });
 }
 
+/* ---------------- 인격 ---------------- */
+
+const identities = [];
+{
+  const sinKeys = keysOf('sin');
+  const attackKeys = keysOf('attack');
+  const sinnerKeys = keysOf('sinner');
+  const files = readdirSync(SRC).filter((f) => f.startsWith('인격-')).sort();
+  for (const file of files) {
+    const { identities: list, issues } = parseIdentityDoc(read(file), sinKeys, attackKeys);
+    report.identities.push(...issues);
+    for (const { sinnerName, ...rest } of list) {
+      const sinner = sinnerKeys[sinnerName];
+      if (!sinner) { report.identities.push(`알 수 없는 수감자 "${sinnerName}" (${rest.name})`); continue; }
+      identities.push({ id: `idt-${hash(`${sinner}/${rest.name}`)}`, sinner, ...rest });
+    }
+  }
+  // 수감자 등록 순서 → 출시일 순
+  const order = Object.values(sinnerKeys);
+  identities.sort((a, b) => order.indexOf(a.sinner) - order.indexOf(b.sinner)
+    || String(a.released ?? '').localeCompare(String(b.released ?? '')));
+}
+
 /* ---------------- 출력 ---------------- */
 
-const conditions = JSON.parse(readFileSync('data/conditions.json', 'utf8'));
-const identities = existsSync('data/identities.json') ? JSON.parse(readFileSync('data/identities.json', 'utf8')) : [];
 const themepacks = [...packs.values()];
 const raw = { conditions, themepacks, events, gifts, identities };
 const { errors, warnings } = validate(raw);
@@ -156,6 +180,7 @@ const lines = [
   `- 기프트 ${gifts.length}개`,
   `- 이벤트 ${events.length}개 (공용 ${events.filter((e) => e.common).length}, 테마팩 전용 ${events.filter((e) => !e.common).length})`,
   `- 테마팩 ${themepacks.length}개`,
+  `- 인격 ${identities.length}개 (기본 스킬 ${identities.reduce((s, i) => s + i.skills.length, 0)}개, 추가 스킬 ${identities.reduce((s, i) => s + (i.extraSkills?.length ?? 0), 0)}개 — 판정에는 기본 스킬만 사용)`,
   `- 선택지 ${checkNodes}개 중 판정 ${checks}개`,
   `- 검사기: 오류 ${errors.length}, 경고 ${warnings.length}`,
   `- 확인이 필요한 이벤트: ${report.events.length}개`,
@@ -169,6 +194,9 @@ const lines = [
   ...report.misc.map((m) => `- ${m}`),
   ...report.gifts.map((m) => `- ${m}`),
   '',
+  '## 인격',
+  ...report.identities.map((m) => `- ${m}`),
+  '',
   '## 검사기 오류',
   ...errors.map((m) => `- ${m}`),
   '',
@@ -179,6 +207,7 @@ const dump = (name, data) => writeFileSync(name, `${JSON.stringify(data, null, 2
 dump(`${OUT}/gifts.json`, gifts);
 dump(`${OUT}/events.json`, events);
 dump(`${OUT}/themepacks.json`, themepacks);
+dump(`${OUT}/identities.json`, identities);
 writeFileSync(`${OUT}/report.md`, lines.join('\n'));
 
 // 검수용: 모든 이벤트를 사람이 읽기 쉬운 트리로
@@ -208,7 +237,7 @@ for (const p of [{ name: '공용 이벤트', events: events.filter((e) => e.comm
 }
 writeFileSync(`${OUT}/preview.txt`, tree.join('\n'));
 
-console.log(lines.slice(2, 9).join('\n'));
+console.log(lines.slice(2, 10).join('\n'));
 console.log(`\n보고서: ${OUT}/report.md, 전체 미리보기: ${OUT}/preview.txt`);
 
 if (apply) {
@@ -219,5 +248,6 @@ if (apply) {
   dump('data/gifts.json', gifts);
   dump('data/events.json', events);
   dump('data/themepacks.json', themepacks);
-  console.log('\ndata/gifts.json, data/events.json, data/themepacks.json 에 반영했습니다.');
+  dump('data/identities.json', identities);
+  console.log('\ndata/gifts.json, events.json, themepacks.json, identities.json 에 반영했습니다.');
 }
