@@ -1,0 +1,32 @@
+[
+  {
+    "id": "sample-idt-1",
+    "name": "(샘플) 기본 인격 A",
+    "sinner": "outis",
+    "skills": [
+      { "name": "1스킬", "sin": "gloom", "attack": "pierce", "base": 4, "coins": 2, "power": 2 },
+      { "name": "2스킬", "sin": "envy", "attack": "slash", "base": 3, "coins": 3, "power": 2 },
+      { "name": "3스킬", "sin": "pride", "attack": "pierce", "base": 5, "coins": 3, "power": 3 }
+    ]
+  },
+  {
+    "id": "sample-idt-2",
+    "name": "(샘플) 기본 인격 B",
+    "sinner": "yisang",
+    "skills": [
+      { "name": "1스킬", "sin": "sloth", "attack": "slash", "base": 4, "coins": 1, "power": 7 },
+      { "name": "2스킬", "sin": "gloom", "attack": "blunt", "base": 4, "coins": 2, "power": 4 },
+      { "name": "3스킬", "sin": "wrath", "attack": "slash", "base": 6, "coins": 3, "power": 3 }
+    ]
+  },
+  {
+    "id": "sample-idt-3",
+    "name": "(샘플) 기본 인격 C",
+    "sinner": "gregor",
+    "skills": [
+      { "name": "1스킬", "sin": "lust", "attack": "blunt", "base": 3, "coins": 2, "power": 3 },
+      { "name": "2스킬", "sin": "gluttony", "attack": "pierce", "base": 4, "coins": 2, "power": 3 },
+      { "name": "3스킬", "sin": "wrath", "attack": "blunt", "base": 4, "coins": 4, "power": 2 }
+    ]
+  }
+]

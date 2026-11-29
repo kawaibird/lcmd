@@ -1,0 +1,10 @@
+{
+  "name": "limbus-event-sort",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "import:namu": "node scripts/import-namu.mjs",
+    "serve": "python3 -m http.server 8000"
+  }
+}

@@ -1,0 +1,293 @@
+[
+  {
+    "id": "pack-826854e6",
+    "name": "3.5장 헬스 치킨",
+    "group": "그 밖의 이야기",
+    "events": [
+      "evt-56ec93ff",
+      "evt-53bedcc2"
+    ]
+  },
+  {
+    "id": "pack-16eb8c09",
+    "name": "5.5장 육참골단",
+    "group": "그 밖의 이야기",
+    "events": [
+      "evt-26ba827b",
+      "evt-a21ae24d",
+      "evt-5c79a7a2",
+      "evt-48f8227c",
+      "evt-3ee8c229",
+      {
+        "id": "evt-d30c0934",
+        "modes": [
+          "hard"
+        ]
+      },
+      {
+        "id": "evt-06328438",
+        "modes": [
+          "hard"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pack-d73b2a4f",
+    "name": "6.5장 시간살인시간",
+    "group": "그 밖의 이야기",
+    "events": [
+      "evt-f9d81ad1",
+      "evt-88641158",
+      "evt-1f58a8d7",
+      "evt-ee1ad1d8",
+      "evt-4eadd15c",
+      "evt-caf6a21f",
+      {
+        "id": "evt-518b431a",
+        "modes": [
+          "hard"
+        ]
+      },
+      {
+        "id": "evt-1781500c",
+        "modes": [
+          "hard"
+        ]
+      },
+      {
+        "id": "evt-c12a13d1",
+        "modes": [
+          "hard"
+        ]
+      },
+      {
+        "id": "evt-1be4acdc",
+        "modes": [
+          "hard"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pack-2e00841b",
+    "name": "7.5장 LCB 정기검진",
+    "group": "그 밖의 이야기",
+    "events": [
+      "evt-eb60a805",
+      "evt-03937636",
+      "evt-f9c47336",
+      "evt-d1fa107b",
+      "evt-90fc1665",
+      "evt-57db4565",
+      "evt-d520dd0a",
+      {
+        "id": "evt-779f84fe",
+        "modes": [
+          "hard"
+        ]
+      },
+      {
+        "id": "evt-ff067aa4",
+        "modes": [
+          "hard"
+        ]
+      },
+      {
+        "id": "evt-6d7f34f0",
+        "modes": [
+          "hard"
+        ]
+      },
+      {
+        "id": "evt-1a9bcc13",
+        "modes": [
+          "hard"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pack-efa15c0a",
+    "name": "9.5장 경험기억",
+    "group": "그 밖의 이야기",
+    "events": [
+      "evt-79746c9d",
+      "evt-fb704576",
+      "evt-a3829673",
+      "evt-0133ffca",
+      "evt-02bcc567",
+      "evt-042da3bc"
+    ]
+  },
+  {
+    "id": "pack-d54aabe2",
+    "name": "20번구의 기적 BokGak",
+    "group": "메인 스토리",
+    "events": [
+      "evt-f3c218a3",
+      "evt-c9f3829a"
+    ]
+  },
+  {
+    "id": "pack-4b5028ac",
+    "name": "워프특급 살인사건",
+    "group": "메인 스토리",
+    "events": [
+      "evt-a8c43463",
+      "evt-7b459799",
+      "evt-94e5b41b",
+      "evt-7077afe1",
+      "evt-0b580deb"
+    ]
+  },
+  {
+    "id": "pack-c45c929b",
+    "name": "워프특급 살인사건 BokGak",
+    "group": "메인 스토리",
+    "events": [
+      "evt-307d0537",
+      "evt-5f8b6f1a",
+      "evt-77069ac1",
+      "evt-f2e89a4a"
+    ]
+  },
+  {
+    "id": "pack-09a9d1a2",
+    "name": "꿈이 끝나는",
+    "group": "메인 스토리",
+    "events": [
+      "evt-a837e62e"
+    ]
+  },
+  {
+    "id": "pack-fd2a0df3",
+    "name": "심야청소",
+    "group": "메인 스토리",
+    "events": [
+      "evt-37117e1c",
+      "evt-5c44a400",
+      "evt-66bfc867",
+      "evt-ae6470a2"
+    ]
+  },
+  {
+    "id": "pack-d6a48417",
+    "name": "심야청소 BokGak",
+    "group": "메인 스토리",
+    "events": [
+      "evt-7ae70b15",
+      "evt-4bf1ec69"
+    ]
+  },
+  {
+    "id": "pack-44884a33",
+    "name": "절차탁춘",
+    "group": "메인 스토리",
+    "events": [
+      "evt-b8ed751c",
+      "evt-c30821f2",
+      "evt-aea9df97",
+      "evt-a6c8402a"
+    ]
+  },
+  {
+    "id": "pack-a0aca3ba",
+    "name": "타래 엮기",
+    "group": "메인 스토리",
+    "events": [
+      "evt-fe2c1dcb",
+      "evt-35cc5d75",
+      "evt-21f8d511"
+    ]
+  },
+  {
+    "id": "pack-a87b7519",
+    "name": "바라보아지는",
+    "group": "메인 스토리",
+    "events": [
+      "evt-3004905c",
+      "evt-1f19b435",
+      "evt-5e1d38c4",
+      "evt-25e5682f",
+      "evt-5988d42c",
+      "evt-a3149c0e"
+    ]
+  },
+  {
+    "id": "pack-e415f079",
+    "name": "자색 정오의 시련",
+    "group": "발푸르기스의 밤",
+    "events": [
+      "evt-7b1fdf86",
+      "evt-94f8bd38",
+      "evt-62b36366",
+      "evt-ecec81d0"
+    ]
+  },
+  {
+    "id": "pack-c6bcc276",
+    "name": "탄환이 찍은 마침표",
+    "group": "발푸르기스의 밤",
+    "events": [
+      "evt-f26e623c",
+      "evt-26875064",
+      "evt-6c12136f",
+      "evt-1135f5f5"
+    ]
+  },
+  {
+    "id": "pack-1a3fd694",
+    "name": "증오와 절망",
+    "group": "발푸르기스의 밤",
+    "events": [
+      "evt-e3dc36b1",
+      "evt-d907fc7e",
+      "evt-c97184c8",
+      "evt-e03ff90a"
+    ]
+  },
+  {
+    "id": "pack-3d29e187",
+    "name": "호박색 어스름의 시련",
+    "group": "발푸르기스의 밤",
+    "events": [
+      "evt-22fa7ba6",
+      "evt-fd3a3739",
+      "evt-1394e438",
+      "evt-f5271a12",
+      "evt-53cf45f5",
+      "evt-d90d6dde"
+    ]
+  },
+  {
+    "id": "pack-d64c6cc0",
+    "name": "새벽 뒤 꿰뚫어 오는 쐐기",
+    "group": "발푸르기스의 밤",
+    "events": [
+      "evt-34cbc0c4",
+      "evt-d072502c",
+      "evt-13a873e7",
+      "evt-5a9e6d94",
+      "evt-ff8b7924"
+    ]
+  },
+  {
+    "id": "pack-068d6d7f",
+    "name": "거울굴절철도 5호선",
+    "group": "거울굴절철도",
+    "events": [
+      "evt-4f6315d3",
+      "evt-3eebf6a5",
+      "evt-d7d0350e"
+    ]
+  },
+  {
+    "id": "pack-33723469",
+    "name": "뽕.황",
+    "group": "기타",
+    "events": [
+      "evt-0c9caaa3"
+    ]
+  }
+]

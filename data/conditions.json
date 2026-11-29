@@ -1,0 +1,33 @@
+{
+  "kinds": {
+    "sin": { "label": "죄악 속성" },
+    "sinner": { "label": "수감자" },
+    "attack": { "label": "공격 유형" }
+  },
+  "items": [
+    { "kind": "sin", "key": "wrath", "name": "분노", "color": "#e0524a" },
+    { "kind": "sin", "key": "lust", "name": "색욕", "color": "#ec8a2f" },
+    { "kind": "sin", "key": "sloth", "name": "나태", "color": "#e3c03a" },
+    { "kind": "sin", "key": "gluttony", "name": "탐식", "color": "#8cc152" },
+    { "kind": "sin", "key": "gloom", "name": "우울", "color": "#3fb1d6" },
+    { "kind": "sin", "key": "pride", "name": "오만", "color": "#5b7ee0" },
+    { "kind": "sin", "key": "envy", "name": "질투", "color": "#a35ad1" },
+
+    { "kind": "sinner", "key": "yisang", "name": "이상" },
+    { "kind": "sinner", "key": "faust", "name": "파우스트" },
+    { "kind": "sinner", "key": "donquixote", "name": "돈키호테" },
+    { "kind": "sinner", "key": "ryoshu", "name": "료슈" },
+    { "kind": "sinner", "key": "meursault", "name": "뫼르소" },
+    { "kind": "sinner", "key": "honglu", "name": "홍루" },
+    { "kind": "sinner", "key": "heathcliff", "name": "히스클리프" },
+    { "kind": "sinner", "key": "ishmael", "name": "이스마엘" },
+    { "kind": "sinner", "key": "rodion", "name": "로쟈" },
+    { "kind": "sinner", "key": "sinclair", "name": "싱클레어" },
+    { "kind": "sinner", "key": "outis", "name": "오티스" },
+    { "kind": "sinner", "key": "gregor", "name": "그레고르" },
+
+    { "kind": "attack", "key": "slash", "name": "참격" },
+    { "kind": "attack", "key": "pierce", "name": "관통" },
+    { "kind": "attack", "key": "blunt", "name": "타격" }
+  ]
+}

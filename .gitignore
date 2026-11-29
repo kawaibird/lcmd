@@ -1,0 +1,4 @@
+# 가져오기 중간 결과물 (scripts/import-namu.mjs 실행 시 재생성)
+import/out/
+# 나무위키 원문 사본 (변환용, 로컬에만 보관)
+import/namu/

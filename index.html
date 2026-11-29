@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#14110f">
+  <title>거울 던전 이벤트 도우미</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="top-row">
+      <h1><a href="#/packs">거울 던전 이벤트 도우미</a></h1>
+      <div class="mode-switch" role="group" aria-label="난이도">
+        <button type="button" data-mode="all">전체</button>
+        <button type="button" data-mode="normal">일반</button>
+        <button type="button" data-mode="hard">하드</button>
+      </div>
+    </div>
+    <nav class="tabs">
+      <a href="#/packs" data-tab="packs">테마팩</a>
+      <a href="#/events" data-tab="events">이벤트</a>
+      <a href="#/gifts" data-tab="gifts">에고 기프트</a>
+    </nav>
+  </header>
+
+  <div id="banner" class="banner" hidden>
+    저장하지 않은 편집 내용을 미리 보는 중입니다. <a href="#/edit">편집으로 돌아가기</a>
+  </div>
+
+  <main id="app" class="container">
+    <p class="muted">불러오는 중…</p>
+  </main>
+
+  <footer class="container muted small">
+    비공식 팬 제작 도구입니다. 데이터는 실제 게임과 다를 수 있습니다.
+    · <a href="#/edit">데이터 편집</a>
+    <br>이벤트·기프트 데이터 일부 출처:
+    <a href="https://namu.wiki/w/Limbus%20Company/%EC%84%A0%ED%83%9D%EC%A7%80" target="_blank" rel="noopener">나무위키 「Limbus Company/선택지」 및 하위 문서</a>,
+    「Limbus Company/거울 던전/E.G.O 기프트」 하위 문서
+    (<a href="https://creativecommons.org/licenses/by-nc-sa/2.0/kr/" target="_blank" rel="noopener">CC BY-NC-SA 2.0 KR</a>).
+    가져온 데이터는 형식을 바꾸어 수정한 것이며, 동일한 라이선스를 따릅니다.
+  </footer>
+
+  <script src="js/app.js" type="module"></script>
+</body>
+</html>
