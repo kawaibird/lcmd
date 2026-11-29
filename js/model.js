@@ -211,13 +211,17 @@ export function bestSkillChance(check, target, identity, sp, extraFacts = []) {
   return best;
 }
 
-/** 판정 하나에 대해 인격별 최고 성공 확률 순위 */
+/**
+ * 판정 하나에 대해 인격별 최고 성공 확률 순위
+ * @param {number|((identity)=>number)} sp 정신력 (인격별로 다르면 함수)
+ */
 export function rankIdentities(check, identities, sp, extraFacts = []) {
+  const spOf = typeof sp === 'function' ? sp : () => sp;
   const rows = [];
   for (const identity of identities) {
     let best = null;
     for (const target of check.targets ?? []) {
-      const r = bestSkillChance(check, target, identity, sp, extraFacts);
+      const r = bestSkillChance(check, target, identity, spOf(identity), extraFacts);
       if (r && (!best || r.p > best.p)) best = { ...r, target };
     }
     if (best) rows.push({ identity, ...best });

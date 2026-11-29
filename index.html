@@ -28,9 +28,14 @@
     저장하지 않은 편집 내용을 미리 보는 중입니다. <a href="#/edit">편집으로 돌아가기</a>
   </div>
 
-  <main id="app" class="container">
-    <p class="muted">불러오는 중…</p>
-  </main>
+  <div class="layout">
+    <main id="app" class="content">
+      <p class="muted">불러오는 중…</p>
+    </main>
+    <aside id="team" class="team-panel" aria-label="내 편성"></aside>
+  </div>
+  <div class="team-backdrop" data-team-close></div>
+  <button type="button" class="team-fab" id="teamFab">편성</button>
 
   <footer class="container muted small">
     비공식 팬 제작 도구입니다. 데이터는 실제 게임과 다를 수 있습니다.

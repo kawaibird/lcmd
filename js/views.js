@@ -17,14 +17,21 @@ const ui = {
   gifts: { q: '', f: null },
 };
 
+/** 현재 화면의 판정 영역을 다시 그리는 함수 (판정이 없는 화면이면 null). 편성 패널에서 호출 */
+let activeRefresh = null;
+
 export function setContext(ctx) {
   ({ db, mode, app } = ctx);
+  activeRefresh = null;
 }
 
-/* ---------------- 성공 확률 계산기 ---------------- */
+/* ---------------- 성공 확률 계산기 · 내 편성 ---------------- */
+// 거울 던전에서는 수감자마다 인격 1개(총 12명)를 쓰므로, 현재 편성과 수감자별 정신력으로 계산한다.
 
 const CALC_KEY = 'limbus-calc';
-const MANUAL = '__manual';
+const TEAM_KEY = 'limbus-team';
+const SP_MIN = -45;
+const SP_MAX = 45;
 const MANUAL_FIELDS = [
   ['base', '기본 수치'],
   ['coins', '코인 수'],
@@ -34,33 +41,41 @@ const MANUAL_FIELDS = [
 const AUTO_KINDS = new Set(['sin', 'sinner', 'attack']);
 const kindOf = (key) => key.split(':')[0];
 
-const calc = (() => {
-  const def = { identity: '', sp: 0, active: [], open: false };
+const loadJson = (key, def) => {
   try {
-    return { ...def, ...JSON.parse(localStorage.getItem(CALC_KEY)) };
+    return { ...def, ...JSON.parse(localStorage.getItem(key)) };
   } catch {
     return def;
   }
-})();
+};
+const calc = loadJson(CALC_KEY, { mode: 'team', sp: 0, active: [], open: false });
+if (calc.mode !== 'manual') calc.mode = 'team';
+/** 수감자 키 → { identity, sp, off } */
+const team = loadJson(TEAM_KEY, {});
 
 const saveCalc = () => localStorage.setItem(CALC_KEY, JSON.stringify(calc));
-const calcIdentity = () => db.identityById.get(calc.identity);
-const isManual = () => calc.identity === MANUAL;
+const saveTeam = () => localStorage.setItem(TEAM_KEY, JSON.stringify(team));
+const isManual = () => calc.mode === 'manual';
 const num = (v) => typeof v === 'number' && Number.isFinite(v);
+const clampSp = (v) => Math.max(SP_MIN, Math.min(SP_MAX, Math.round(Number(v) || 0)));
+
+const sinners = () => db.conditions.filter((c) => c.kind === 'sinner');
+const sinnerName = (key) => db.condByRef.get(`sinner:${key}`)?.name ?? key;
+const identitiesOf = (key) => db.identities.filter((i) => i.sinner === key);
+/** 편성된 인격 (저장값이 없거나 사라졌으면 첫 인격 = 보통 기본 인격) */
+const teamIdentity = (key) => db.identityById.get(team[key]?.identity) ?? identitiesOf(key)[0];
+const teamSp = (key) => clampSp(team[key]?.sp);
+const teamMembers = () => sinners()
+  .filter((s) => !team[s.key]?.off).map((s) => teamIdentity(s.key)).filter(Boolean);
 
 function calcReady() {
   if (isManual()) return MANUAL_FIELDS.every(([k]) => num(calc[k])) && calc.coins >= 0 && calc.coins <= 20;
-  return Boolean(calcIdentity());
+  return teamMembers().length > 0;
 }
 
-/** 체크박스로 켜진 조건 (인격 모드에서는 자동 판단 종류 제외) */
+/** 체크박스로 켜진 조건 (편성 모드에서는 자동 판단 종류 제외) */
 function extraFacts() {
   return isManual() ? calc.active : calc.active.filter((k) => !AUTO_KINDS.has(kindOf(k)));
-}
-
-function identityLabel(i) {
-  const sinner = db.condByRef.get(`sinner:${i.sinner}`)?.name ?? i.sinner;
-  return `${sinner} · ${i.name}`;
 }
 
 function fmtPct(p) {
@@ -72,7 +87,9 @@ function fmtPct(p) {
 
 const probClass = (p) => (p >= 0.7 ? 'hi' : p <= 0.3 ? 'lo' : 'mid');
 const bonusNote = (bonus) => (bonus ? ` ${formatBonus(bonus)}` : '');
+const skillShort = (s) => s.name.match(/^\d스킬/)?.[0] ?? s.name;
 
+/** 성공값 칸: 직접 입력이면 그 수치로, 편성이면 가장 높은 수감자의 확률 */
 function probHtml(check, t) {
   if (!calcReady() || typeof t.value !== 'number') return '';
   if (isManual()) {
@@ -82,105 +99,185 @@ function probHtml(check, t) {
     const p = successChance(check, t, { ...calc, heads: headsFromSp(calc.sp) }, bonus);
     return `<span class="prob ${probClass(p)}">${fmtPct(p)}${bonus ? `<small>${bonusNote(bonus)}</small>` : ''}</span>`;
   }
-  const r = bestSkillChance(check, t, calcIdentity(), calc.sp, extraFacts());
-  if (!r) return '<span class="prob na">스킬 없음</span>';
-  return `<span class="prob ${probClass(r.p)}">${fmtPct(r.p)}<small> ${esc(r.skill.name)}${bonusNote(r.bonus)}</small></span>`;
+  let best = null;
+  for (const idt of teamMembers()) {
+    const r = bestSkillChance(check, t, idt, teamSp(idt.sinner), extraFacts());
+    if (r && (!best || r.p > best.p)) best = { ...r, idt };
+  }
+  if (!best) return '<span class="prob na">해당 스킬 없음</span>';
+  return `<span class="prob ${probClass(best.p)}" title="${esc(best.idt.name)} ${esc(best.skill.name)}">${fmtPct(best.p)}<small> ${esc(sinnerName(best.idt.sinner))}${bonusNote(best.bonus)}</small></span>`;
 }
 
-/** 판정별 추천 인격 (상위 3) */
+/** 판정별 내 편성 순위 (상위 4명 + 나머지 접기) */
 function recommendHtml(check) {
-  if (!db.identities.length || !check.targets?.length) return '';
-  const rows = rankIdentities(check, db.identities, calc.sp, extraFacts()).slice(0, 3);
-  if (!rows.length) return '';
+  if (isManual() || !check.targets?.length) return '';
+  const members = teamMembers();
+  if (!members.length) return '';
+  const rows = rankIdentities(check, members, (i) => teamSp(i.sinner), extraFacts());
+  const missing = members.length - rows.length;
+  const chip = (r, top) => `
+    <span class="rec ${top ? 'top' : ''}" title="${esc(r.identity.name)} · ${esc(r.skill.name)}">
+      <b>${esc(sinnerName(r.identity.sinner))}</b>
+      <small class="muted">${esc(skillShort(r.skill))} · ${esc(condInfo(db, r.target).name)}${bonusNote(r.bonus)}</small>
+      <b class="prob ${probClass(r.p)}">${fmtPct(r.p)}</b></span>`;
+  const head = rows.slice(0, 4);
+  const rest = rows.slice(4);
   return `
     <div class="recommend">
-      <span class="label">추천 인격</span>
-      ${rows.map((r) => `
-        <span class="rec">${esc(identityLabel(r.identity))}
-          <small class="muted">${esc(r.skill.name)} · ${esc(condInfo(db, r.target).name)}${bonusNote(r.bonus)}</small>
-          <b class="prob ${probClass(r.p)}">${fmtPct(r.p)}</b></span>`).join('')}
+      <span class="label">내 편성 추천</span>
+      ${head.map((r, i) => chip(r, i === 0 && r.p > 0)).join('') || '<span class="muted small">판정할 수 있는 수감자 없음</span>'}
+      ${rest.length ? `<details class="rec-more"><summary class="muted small">나머지 ${rest.length}명</summary>
+        ${rest.map((r) => chip(r, false)).join('')}</details>` : ''}
+      ${missing ? `<span class="muted small">해당 속성 스킬 없음 ${missing}명</span>` : ''}
     </div>`;
 }
 
-function identityOptions() {
-  const groups = db.conditions.filter((c) => c.kind === 'sinner').map((s) => ({
-    label: s.name,
-    items: db.identities.filter((i) => i.sinner === s.key),
-  })).filter((g) => g.items.length);
-  return `
-    <option value="" ${calc.identity === '' ? 'selected' : ''}>— 선택 안 함 —</option>
-    ${groups.map((g) => `<optgroup label="${esc(g.label)}">${g.items.map((i) =>
-      `<option value="${esc(i.id)}" ${calc.identity === i.id ? 'selected' : ''}>${esc(i.name)}</option>`).join('')}</optgroup>`).join('')}
-    <option value="${MANUAL}" ${isManual() ? 'selected' : ''}>수치 직접 입력…</option>`;
+function teamTableHtml() {
+  return sinners().map((s) => {
+    const cur = teamIdentity(s.key);
+    const off = Boolean(team[s.key]?.off);
+    return `
+      <div class="team-row ${off ? 'off' : ''}">
+        <label class="toggle" title="출전 여부"><input type="checkbox" data-team-on="${esc(s.key)}" ${off ? '' : 'checked'}><b>${esc(s.name)}</b></label>
+        <select data-team-idt="${esc(s.key)}" title="${esc(cur?.name ?? '')}">${identitiesOf(s.key).map((i) =>
+          `<option value="${esc(i.id)}" ${cur?.id === i.id ? 'selected' : ''}>${esc(i.name)}${i.rarity ? ` (${esc(i.rarity)})` : ''}</option>`).join('')}</select>
+        <input class="sp" type="number" min="${SP_MIN}" max="${SP_MAX}" step="1" data-team-sp="${esc(s.key)}" value="${teamSp(s.key)}" title="정신력 (${SP_MIN}~${SP_MAX})">
+      </div>`;
+  }).join('');
 }
 
+const teamCountText = () => `출전 ${teamMembers().length}명`;
+
 function calcStateText() {
-  if (!calcReady()) return isManual() ? '수치를 입력하세요' : '인격을 선택하세요';
-  return isManual() ? '직접 입력' : identityLabel(calcIdentity());
+  if (isManual()) return calcReady() ? '' : '수치를 입력하세요';
+  return teamCountText();
+}
+
+/**
+ * 화면 오른쪽 편성 패널. 데이터가 바뀔 때만 다시 그린다.
+ * 변경 시 현재 화면의 판정 확률을 즉시 갱신
+ */
+export function mountTeam(el, ctx) {
+  ({ db } = ctx);
+  el.innerHTML = `
+    <div class="team-panel-head">
+      <b>내 편성</b> <span class="muted small" id="teamCount">${teamCountText()}</span>
+      <button type="button" class="team-close" data-team-close aria-label="닫기">✕</button>
+    </div>
+    <div class="team-row team-head muted small"><span>출전</span><span>인격</span><span>정신력</span></div>
+    <div class="team">${teamTableHtml()}</div>
+    <div class="ed-actions"><button type="button" class="btn-small" data-team-reset>정신력 모두 0</button></div>
+    <p class="muted small">이벤트 판정의 성공 확률과 추천에 바로 반영됩니다.
+      수감자마다 편성 인격의 기본 스킬(1~3)과 자기 정신력(앞면 확률 = 50% + 정신력)으로 계산합니다.
+      편성은 이 브라우저에 저장됩니다.</p>`;
+
+  const teamEntry = (key) => (team[key] ??= {});
+  const changed = () => {
+    saveTeam();
+    el.querySelector('#teamCount').textContent = teamCountText();
+    activeRefresh?.();
+  };
+
+  el.addEventListener('change', (ev) => {
+    const t = ev.target;
+    if (t.dataset.teamIdt) {
+      teamEntry(t.dataset.teamIdt).identity = t.value;
+      t.title = t.selectedOptions[0]?.text ?? '';
+    } else if (t.dataset.teamOn) {
+      if (t.checked) delete teamEntry(t.dataset.teamOn).off;
+      else teamEntry(t.dataset.teamOn).off = true;
+      t.closest('.team-row').classList.toggle('off', !t.checked);
+    } else return;
+    changed();
+  });
+  el.addEventListener('input', (ev) => {
+    const t = ev.target;
+    if (!t.dataset.teamSp) return;
+    teamEntry(t.dataset.teamSp).sp = clampSp(t.value);
+    changed();
+  });
+  // 입력을 마치면 범위 밖 값을 보정해서 표시
+  el.addEventListener('focusout', (ev) => {
+    const t = ev.target;
+    if (t.dataset.teamSp) t.value = teamSp(t.dataset.teamSp);
+  });
+  el.addEventListener('click', (ev) => {
+    if (!ev.target.closest('[data-team-reset]')) return;
+    for (const s of sinners()) teamEntry(s.key).sp = 0;
+    el.querySelectorAll('[data-team-sp]').forEach((i) => { i.value = 0; });
+    changed();
+  });
 }
 
 /** checks: 현재 화면에 표시되는 판정 목록 (체크박스로 켜는 보정 조건 수집용) */
 function calcPanel(checks) {
   const toggles = [...new Set(checks.flatMap((c) => (c.bonuses ?? []).map(condKey)))]
     .filter((k) => (isManual() ? kindOf(k) !== 'sin' : !AUTO_KINDS.has(kindOf(k))));
-  const idt = calcIdentity();
   return `
-    <details class="calc card" id="calc" ${calc.open ? 'open' : ''}>
-      <summary><b>성공 확률 계산기</b> <span class="muted small" id="calcState">${esc(calcStateText())}</span></summary>
-      <div class="calc-grid">
-        <label class="field wide"><span>인격</span>
-          <select data-calc="identity">${identityOptions()}</select></label>
-        ${isManual() ? MANUAL_FIELDS.map(([k, label]) => `
-          <label class="field"><span>${label}</span>
-            <input type="number" inputmode="decimal" step="any" data-calc="${k}" value="${esc(calc[k] ?? '')}"></label>`).join('') : ''}
-        <label class="field"><span>정신력 (앞면 ${headsFromSp(calc.sp)}%)</span>
-          <input type="number" inputmode="numeric" min="-45" max="45" step="1" data-calc="sp" value="${esc(calc.sp ?? 0)}"></label>
+    <div class="calc card" id="calc">
+      <div class="calc-mode">
+        <span class="muted small">확률 기준</span>
+        <label><input type="radio" name="calc-mode" data-calc-mode value="team" ${isManual() ? '' : 'checked'}> 내 편성</label>
+        <label><input type="radio" name="calc-mode" data-calc-mode value="manual" ${isManual() ? 'checked' : ''}> 수치 직접 입력</label>
+        <span class="muted small" id="calcState">${esc(calcStateText())}</span>
       </div>
-      ${idt ? `<div class="skills small">${(idt.skills ?? []).map((s) => `
-        <span class="tag">${esc(s.name)} ${condBadge({ cond: `sin:${s.sin}` })}
-          ${s.attack ? esc(condInfo(db, { cond: `attack:${s.attack}` }).name) : ''}
-          ${esc(s.base)} + ${esc(s.power)}×${esc(s.coins)}</span>`).join('')}</div>` : ''}
+      ${isManual() ? `
+        <div class="calc-grid">
+          ${MANUAL_FIELDS.map(([k, label]) => `
+            <label class="field"><span>${label}</span>
+              <input type="number" step="any" data-calc="${k}" value="${esc(calc[k] ?? '')}"></label>`).join('')}
+          <label class="field"><span>정신력 (앞면 ${headsFromSp(calc.sp)}%)</span>
+            <input type="number" min="${SP_MIN}" max="${SP_MAX}" step="1" data-calc="sp" value="${esc(calc.sp ?? 0)}"></label>
+        </div>
+        <p class="muted small">수치 = 기본 수치 + 앞면 수 × 코인 위력 + 보정. 7죄 보정은 해당 속성 칸에 자동 적용, 그 외 보정은 체크한 경우만 적용됩니다.</p>` : ''}
       ${toggles.length ? `
         <div class="calc-toggles"><span class="muted small">해당하는 조건</span>
           ${toggles.map((k) => `
             <label class="toggle"><input type="checkbox" data-active="${esc(k)}" ${calc.active.includes(k) ? 'checked' : ''}>${refBadge(k)}</label>`).join('')}
         </div>` : ''}
-      <p class="muted small">수치 = 기본 수치 + 앞면 수 × 코인 위력 + 보정, 앞면 확률 = 50% + 정신력.
-        ${isManual()
-          ? '7죄 보정은 해당 속성 칸에 자동 적용, 그 외 보정은 체크한 경우만 적용됩니다.'
-          : '각 칸은 인격의 해당 속성 스킬로 계산하며(여러 개면 가장 유리한 스킬), 수감자·속성·공격 유형 보정은 자동 적용됩니다.'}</p>
-    </details>`;
+    </div>`;
 }
 
-/** 계산기 입력이 바뀌면 판정 영역(#checks)을 다시 그린다. 인격 선택이 바뀌면 패널도 다시 그림 */
+/** 계산 기준이 바뀌면 판정 영역(#checks)을 다시 그린다. 편성 패널도 같은 함수로 갱신 */
 function wireCalc(checks, renderChecks) {
   const panel = app.querySelector('#calc');
   const target = app.querySelector('#checks');
-  if (!panel || !target) return;
-  panel.addEventListener('toggle', () => { calc.open = panel.open; saveCalc(); });
-  panel.addEventListener('input', (ev) => {
+  if (!target) return;
+  const refresh = () => {
+    target.innerHTML = renderChecks();
+    const st = app.querySelector('#calcState');
+    if (st) st.textContent = calcStateText();
+  };
+  activeRefresh = refresh;
+  if (!panel) return;
+
+  panel.addEventListener('change', (ev) => {
     const el = ev.target;
-    const key = el.dataset.calc;
-    if (key === 'identity') {
-      calc.identity = el.value;
+    if (el.dataset.calcMode !== undefined) {
+      calc.mode = el.value;
       saveCalc();
       panel.outerHTML = calcPanel(checks);
       wireCalc(checks, renderChecks);
       target.innerHTML = renderChecks();
       return;
     }
-    if (key) {
-      calc[key] = el.value.trim() === '' ? (key === 'sp' ? 0 : undefined) : Number(el.value);
-      if (key === 'sp') el.previousElementSibling.textContent = `정신력 (앞면 ${headsFromSp(calc.sp)}%)`;
-    } else if (el.dataset.active) {
-      const set = new Set(calc.active);
-      if (el.checked) set.add(el.dataset.active);
-      else set.delete(el.dataset.active);
-      calc.active = [...set];
-    } else return;
+    if (!el.dataset.active) return;
+    const set = new Set(calc.active);
+    if (el.checked) set.add(el.dataset.active);
+    else set.delete(el.dataset.active);
+    calc.active = [...set];
     saveCalc();
-    target.innerHTML = renderChecks();
-    panel.querySelector('#calcState').textContent = calcStateText();
+    refresh();
+  });
+
+  panel.addEventListener('input', (ev) => {
+    const el = ev.target;
+    if (el.type !== 'number' || !el.dataset.calc) return;
+    const key = el.dataset.calc;
+    calc[key] = el.value.trim() === '' ? (key === 'sp' ? 0 : undefined) : Number(el.value);
+    if (key === 'sp') el.previousElementSibling.textContent = `정신력 (앞면 ${headsFromSp(calc.sp)}%)`;
+    saveCalc();
+    refresh();
   });
 }
 
